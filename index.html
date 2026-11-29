@@ -8,19 +8,19 @@
 <meta property="og:title" content="Tour des Flandres cyclo depuis Lille · 3 avril 2027 · Gratuit">
 <meta property="og:description" content="Sortie cyclo gratuite depuis Lille : 141 km, 10 bergs pavés (Koppenberg, Paterberg, Vieux Quaremont) le 3 avril 2027, la veille du Ronde.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://oparrod-afk.github.io/flandres/image1.png">
+<meta property="og:image" content="https://oparrod-afk.github.io/flandres/image1-bourgogne.png">
 <meta property="og:url" content="https://oparrod-afk.github.io/flandres/">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tour des Flandres cyclo depuis Lille · 3 avril 2027 · Gratuit">
 <meta name="twitter:description" content="Sortie cyclo gratuite depuis Lille : 141 km, 10 bergs pavés (Koppenberg, Paterberg, Vieux Quaremont) le 3 avril 2027, la veille du Ronde.">
-<meta name="twitter:image" content="https://oparrod-afk.github.io/flandres/image1.png">
+<meta name="twitter:image" content="https://oparrod-afk.github.io/flandres/image1-bourgogne.png">
 <meta property="og:site_name" content="Tour des Flandres cyclo depuis Lille">
 <meta property="og:image:alt" content="Affiche du Tour des Flandres cyclo depuis Lille, samedi 3 avril 2027">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="keywords" content="tour des flandres cyclo, cyclo lille, sortie vélo pavés, bergs flandriens, koppenberg, paterberg, vieux quaremont, ronde van vlaanderen, marcq-en-barœul">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%278%27 fill=%27%23C23B22%27/%3E%3Ctext x=%2732%27 y=%2746%27 font-size=%2740%27 font-family=%27Impact,sans-serif%27 text-anchor=%27middle%27 fill=%27%23FFF6DD%27%3EF%3C/text%3E%3C/svg%3E">
-<link rel="preload" as="image" href="./image1-hd.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="./image1-bourgogne-hd.webp" type="image/webp" fetchpriority="high">
 <meta name="google-site-verification" content="4giDFYwa53yWgqXKaEB2_NuKmc3ALFUKxirkCPZrKPo" />
 <!-- Vérification Bing Webmaster Tools (si besoin)
 <meta name="msvalidate.01" content="TON_CODE_BING">
@@ -46,7 +46,7 @@
    "inLanguage": "fr",
    "primaryImageOfPage": {
     "@type": "ImageObject",
-    "url": "https://oparrod-afk.github.io/flandres/image1.png"
+    "url": "https://oparrod-afk.github.io/flandres/image1-bourgogne.png"
    },
    "about": {
     "@id": "https://oparrod-afk.github.io/flandres/#evenement"
@@ -66,7 +66,7 @@
    "sport": "Cyclisme",
    "url": "https://oparrod-afk.github.io/flandres/",
    "image": [
-    "https://oparrod-afk.github.io/flandres/image1.png"
+    "https://oparrod-afk.github.io/flandres/image1-bourgogne.png"
    ],
    "location": {
     "@type": "Place",
@@ -561,17 +561,6 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
 .yt-play:hover::after{background:var(--amber);color:var(--ink)}
 .yt-note{font-size:14px;color:var(--muted);margin:8px 0 0}
 
-/* Drapeau de Bourgogne superposé au dessin d'accueil (position réglable ici) */
-:root{--flag-left:76%;--flag-top:8%;--flag-w:14%}
-.hero-art{position:relative;transform:rotate(1.5deg);transition:transform .4s}
-.hero-art:hover{transform:rotate(0)}
-@media(min-width:1200px){.hero-art{transform:rotate(1deg) scale(1.04)}.hero-art:hover{transform:rotate(0) scale(1.04)}}
-@media(max-width:899px){.hero-art{transform:rotate(1deg)}}
-.hero-art img,.hero-art img:hover{transform:none!important}
-.flag-bg{position:absolute;left:var(--flag-left);top:var(--flag-top);width:var(--flag-w);height:auto;z-index:2;filter:drop-shadow(2px 3px 0 rgba(28,26,22,.35));transform-origin:0 50%;animation:wave 3.2s ease-in-out infinite}
-@keyframes wave{50%{transform:skewY(-3deg) scaleX(.97)}}
-.flag-bg.edit{cursor:grab;outline:2px dashed var(--red);touch-action:none}
-#flag-box{position:fixed;left:12px;bottom:12px;z-index:300;background:var(--ink);color:var(--paper);border:3px solid var(--amber);padding:10px 14px;font:600 15px/1.4 'Barlow',sans-serif;max-width:340px}
 </style>
 </head>
 <body>
@@ -623,19 +612,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <a class="btn btn-ink" href="#parcours">Voir le parcours</a>
       </div>
     </div>
-    <div><div class="hero-art"><picture><source type="image/webp" srcset="./image1-hd.webp"><img fetchpriority="high" width="763" height="429" src="./image1.png" alt="Tour des Flandres depuis Lille – Ronde van Vlaanderen van Rijsel"></picture>
-      <svg id="flag-bg" class="flag-bg" viewBox="0 0 120 80" role="img" aria-label="Drapeau de Bourgogne : croix de Saint-André rouge noueuse sur fond blanc">
-        <defs><clipPath id="fbc"><path d="M0 4Q30-4 60 4T120 4V76Q90 84 60 76T0 76Z"/></clipPath></defs>
-        <g clip-path="url(#fbc)">
-          <rect width="120" height="80" fill="#FFF6DD"/>
-          <g stroke="#C23B22" stroke-width="7" stroke-linecap="round" fill="none">
-            <path d="M10 6 110 74M110 6 10 74"/>
-            <path d="M32 21 38 11M52 35 59 26M78 54 84 63M98 68 101 76M88 28 95 22M24 56 17 62" stroke-width="5"/>
-          </g>
-        </g>
-        <path d="M0 4Q30-4 60 4T120 4V76Q90 84 60 76T0 76Z" fill="none" stroke="#1C1A16" stroke-width="3"/>
-      </svg>
-    </div></div>
+    <div><picture><source type="image/webp" srcset="./image1-bourgogne-hd.webp"><img fetchpriority="high" width="763" height="429" src="./image1-bourgogne.png" alt="Tour des Flandres depuis Lille – Ronde van Vlaanderen van Rijsel"></picture></div>
   </div>
   <div class="road" aria-hidden="true">
     <svg class="biker" viewBox="0 0 110 70">
@@ -2013,23 +1990,6 @@ document.querySelectorAll('[data-carpool]').forEach(b => b.addEventListener('cli
     }));
   }
   show();
-})();
-
-/* ===== Drapeau de Bourgogne : mode réglage (ajouter ?flag=1 à l'adresse) ===== */
-(function () {
-  const f = document.getElementById('flag-bg'); if (!f || !/[?&]flag=1/.test(location.search)) return;
-  const art = f.parentElement, root = document.documentElement.style;
-  let l = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--flag-left')) || 76, t = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--flag-top')) || 8, w = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--flag-w')) || 14;
-  const box = document.createElement('div'); box.id = 'flag-box'; document.body.appendChild(box);
-  f.classList.add('edit');
-  function apply() { root.setProperty('--flag-left', l.toFixed(1) + '%'); root.setProperty('--flag-top', t.toFixed(1) + '%'); root.setProperty('--flag-w', w.toFixed(1) + '%');
-    box.innerHTML = 'Glisse le drapeau, touches + / − pour la taille.<br><code>--flag-left:' + l.toFixed(1) + '%;--flag-top:' + t.toFixed(1) + '%;--flag-w:' + w.toFixed(1) + '%</code><br>Copie ces valeurs dans la ligne <code>:root</code> du CSS.'; }
-  apply();
-  let d = null;
-  f.addEventListener('pointerdown', e => { const r = art.getBoundingClientRect(); d = { x: e.clientX, y: e.clientY, l, t, r }; f.setPointerCapture(e.pointerId); f.style.animation = 'none'; });
-  f.addEventListener('pointermove', e => { if (!d) return; l = d.l + (e.clientX - d.x) / d.r.width * 100; t = d.t + (e.clientY - d.y) / d.r.height * 100; apply(); });
-  f.addEventListener('pointerup', () => { d = null; });
-  addEventListener('keydown', e => { if (e.key === '+' || e.key === '=') w += .5; else if (e.key === '-') w = Math.max(3, w - .5); else return; apply(); });
 })();
 
 /* ===== Hors-ligne (PWA) ===== */
