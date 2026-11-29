@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour aller plus loin · Tour des Flandres cyclo depuis Lille</title>
+<meta name="description" content="Conseils pour les pavés, plan de ravitaillement, préparation, histoire du Ronde, terroirs et quiz : pour aller plus loin avant le Tour des Flandres cyclo depuis Lille.">
+<link rel="canonical" href="https://oparrod-afk.github.io/flandres/en-savoir-plus.html">
+<meta name="theme-color" content="#C23B22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%278%27 fill=%27%23C23B22%27/%3E%3Ctext x=%2732%27 y=%2746%27 font-size=%2740%27 font-family=%27Impact,sans-serif%27 text-anchor=%27middle%27 fill=%27%23FFF6DD%27%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;700&display=swap">
+<style>
+:root{--red:#C23B22;--red-d:#A52E18;--ink:#1C1A16;--cream:#F1DDA2;--paper:#FFF6DD;--paper2:#FAF0CF;--amber:#E2951A;--blue:#2F6B8A;--muted:#4A4437}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Barlow',sans-serif;overflow-x:hidden;overflow-x:clip}
+a{color:var(--red-d)}a:hover{color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto}
+section{padding:88px 24px}
+.cond{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase}
+.anton{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;letter-spacing:.16em;text-transform:uppercase;color:var(--red-d)}
+h2.big{margin:8px 0 24px;font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(44px,7vw,84px);line-height:.95;text-transform:uppercase}
+.lead{font-size:20px;line-height:1.6;max-width:64ch;margin:0 0 40px}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .eyebrow{color:var(--amber)}
+.btn{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.12em;text-transform:uppercase;padding:14px 24px;text-decoration:none;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.btn-ink{background:var(--ink);color:var(--paper)}.btn-ink:hover{color:var(--paper)}
+.btn-red{background:var(--red);color:var(--paper)}.btn-red:hover{color:var(--paper)}
+.btn-amber{background:var(--amber);color:var(--ink)}.btn-amber:hover{color:var(--ink);box-shadow:4px 4px 0 #000}
+ 
+/* progress + nav */
+#progress{position:fixed;top:0;left:0;height:4px;width:100%;transform:scaleX(0);transform-origin:0 0;will-change:transform;background:var(--amber);z-index:100}
+nav{position:sticky;top:0;z-index:90;background:var(--red);padding:6px 16px}
+nav .links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px}
+nav a{color:var(--paper);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.1em;text-transform:uppercase;padding:10px}
+nav a:hover{color:var(--amber)}
+nav a.cta{background:var(--ink);margin-left:8px}
+ 
+/* hero */
+header.hero{position:relative;padding:56px 24px 0;overflow:hidden;background:
+ radial-gradient(circle at 20% 20%,rgba(255,246,221,.5),transparent 55%),var(--cream)}
+header.hero::before{content:"";position:absolute;inset:0;opacity:.07;background-image:radial-gradient(var(--ink) 2px,transparent 2.5px);background-size:22px 22px}
+.hero-grid{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding-bottom:40px}
+.hero-grid>div{flex:1 1 420px;min-width:0}
+.hero h1{margin:12px 0 0;font-size:clamp(54px,8.5vw,100px);line-height:.95;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(34px,5vw,58px);color:var(--red);letter-spacing:.04em;margin-top:6px}
+.hero img{width:100%;height:auto;display:block;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transform:rotate(1.5deg);transition:transform .4s}
+.hero img:hover{transform:rotate(0)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.badge{background:var(--ink);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;font-size:16px}
+.badge b{color:var(--amber)}
+.countdown{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.cd{background:var(--ink);color:var(--paper);min-width:78px;padding:10px 12px;text-align:center;border-bottom:4px solid var(--red)}
+.cd .n{font-family:'Anton',sans-serif;font-size:42px;line-height:1}
+.cd .l{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.road{position:relative;height:84px;border-top:6px solid var(--ink);background:repeating-linear-gradient(90deg,#3a352b 0 34px,#2c281f 34px 36px);overflow:hidden}
+.biker{position:absolute;bottom:6px;left:-120px;width:110px;animation:ride 11s linear infinite}
+@keyframes ride{to{left:110%}}
+.wheel{transform-box:fill-box;transform-origin:center;animation:spin .5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+ 
+/* ticker */
+.ticker{background:var(--amber);border-block:3px solid var(--ink);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:10px 0;animation:tick 30s linear infinite;font-family:'Anton',sans-serif;font-size:22px;letter-spacing:.06em;text-transform:uppercase}
+.ticker span{margin:0 28px}
+@keyframes tick{to{transform:translateX(-50%)}}
+ 
+/* weather */
+#meteo{background:var(--blue);color:var(--paper);padding:36px 24px;border-block:4px solid var(--ink)}
+.meteo-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.dot{display:inline-block;width:12px;height:12px;background:#00E676;border-radius:50%;box-shadow:0 0 8px #00E676;margin-right:10px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.mval{font-family:'Anton',sans-serif;font-size:44px;line-height:1}
+.mlab{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--cream)}
+ 
+/* stats */
+.stats{background:var(--ink);color:var(--paper);padding:40px 24px}
+.stats .wrap{display:flex;flex-wrap:wrap;gap:32px 24px;justify-content:space-between}
+.stat{flex:1 1 200px}
+.stat .n{font-family:'Anton',sans-serif;font-size:64px;line-height:1;color:var(--amber)}
+.stat .l{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.08em;text-transform:uppercase}
+ 
+/* why / audience */
+.cards{display:flex;flex-wrap:wrap;gap:24px}
+.card{flex:1 1 300px;min-width:0;background:var(--paper2);border:3px solid var(--ink);padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.card .ic{font-size:40px;line-height:1}
+.card h3{margin:10px 0 8px;font-family:'Anton',sans-serif;font-weight:400;font-size:30px;text-transform:uppercase}
+.card p{margin:0;font-size:18px;line-height:1.55}
+.dark .card{background:#2A2720;border-color:#2A2720;border-top:6px solid var(--amber)}
+.dark .card:hover{box-shadow:6px 6px 0 #000}
+.dark .card h3{color:var(--amber)}
+.dark .card p{color:var(--paper)}
+.video{position:relative;width:100%;aspect-ratio:16/9;border:3px solid var(--ink);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+ 
+/* timeline */
+.tl{display:flex;flex-direction:column;border-top:3px solid var(--ink)}
+.tl .row{display:flex;flex-wrap:wrap;gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--ink)}
+.tl .y{flex:0 0 120px;font-family:'Anton',sans-serif;font-size:44px;line-height:1;color:var(--red)}
+.tl .t{flex:1 1 420px;min-width:0;font-size:19px;line-height:1.55}
+.dark .tl,.dark .tl .row{border-color:#5C5649}
+.dark .tl .y{color:var(--amber)}
+ 
+/* bergs */
+.berg{background:var(--paper2);border:3px solid var(--ink);display:flex;flex-wrap:wrap;margin-bottom:32px}
+.berg .side{flex:1 1 280px;color:var(--paper);padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.berg .body{flex:2 1 420px;padding:32px}
+.berg h3{margin:4px 0 0;font-family:'Anton',sans-serif;font-weight:400;font-size:52px;line-height:1;text-transform:uppercase}
+.berg .nums{display:flex;flex-wrap:wrap;gap:16px 28px}
+.berg .nums b{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:40px;line-height:1}
+.berg .nums span{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase}
+.berg p{margin:0 0 14px;font-size:19px;line-height:1.6}
+.berg q{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:28px;line-height:1.2;quotes:none}
+.berg cite{display:block;margin-top:8px;font-size:16px;color:var(--muted);font-style:normal}
+.bars{background:var(--ink);color:var(--paper);padding:32px;margin-top:16px}
+.bars .cols{display:flex;flex-wrap:wrap;gap:32px}
+.bars .col{flex:1 1 360px;min-width:0}
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.bar .nm{flex:0 0 130px;font-size:17px}.bar .v{flex:0 0 64px;font-weight:600}
+.bar .tr{flex:1;min-width:0}
+.bar .fill{height:22px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.reveal.in .bar .fill{width:var(--w)}
+ 
+/* voix */
+#voix{background:var(--amber)}
+.quote{flex:1 1 320px;min-width:0;margin:0;background:var(--paper2);padding:28px;border:3px solid var(--ink)}
+.quote p{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1.1}
+.quote figcaption{margin-top:14px;font-size:16px;line-height:1.45}
+ 
+/* flandrien studio */
+.studio{flex:1 1 480px;min-width:0;background:#141310;border:3px solid var(--red);border-radius:6px;overflow:hidden;box-shadow:8px 8px 0 #000}
+.studio .top{background:var(--ink);padding:10px 16px;display:flex;justify-content:space-between;border-bottom:2px solid #2A2720;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.studio .stage{padding:24px 20px 16px;display:flex;flex-direction:column;align-items:center;background:radial-gradient(circle,#2B231D,#12100E)}
+.studio .bot{background:var(--ink);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:2px solid #2A2720}
+#rec{width:12px;height:12px;border-radius:50%;background:#555;display:inline-block;margin-right:8px}
+#rec.on{background:var(--red);animation:pulse 1s infinite}
+.mouth{transform-origin:150px 142px}
+.talk .mouth{animation:mouth .18s infinite ease-in-out}
+.talk #head{animation:bob .35s infinite ease-in-out}
+@keyframes mouth{50%{transform:scaleY(3)}}
+@keyframes bob{50%{transform:translateY(-2px)}}
+.eq{display:flex;gap:5px;align-items:flex-end;height:20px;margin-top:10px;opacity:.3}
+.eq i{width:6px;height:4px;background:#00E676;border-radius:2px}
+.talk .eq{opacity:1}
+.talk .eq i{animation:eq .3s infinite ease-in-out}
+.talk .eq i:nth-child(2){animation-delay:.07s}.talk .eq i:nth-child(3){animation-delay:.14s}.talk .eq i:nth-child(4){animation-delay:.21s}
+@keyframes eq{50%{height:18px}}
+ 
+/* estaminet */
+#estaminets{background:var(--paper2);border-top:4px solid var(--ink)}
+.stop{flex:1 1 320px;background:var(--paper);border:3px solid var(--ink);padding:28px}
+.stop h3{margin:4px 0 10px;font-family:'Anton',sans-serif;font-weight:400;font-size:30px;text-transform:uppercase}
+ 
+/* program */
+.prog{border-left:4px solid var(--amber);margin-left:8px}
+.prog .step{position:relative;padding:0 0 28px 28px}
+.prog .step::before{content:"";position:absolute;left:-12px;top:6px;width:20px;height:20px;background:var(--red);border:3px solid var(--ink);border-radius:50%}
+.prog .h{font-family:'Anton',sans-serif;font-size:30px;color:var(--amber)}
+.prog .d{font-size:19px;line-height:1.5}
+ 
+/* checklist */
+.check{columns:2 280px;column-gap:32px;padding:0;margin:0;list-style:none}
+.check li{break-inside:avoid;padding:8px 0 8px 36px;position:relative;font-size:18px;border-bottom:1px dashed #5C5649}
+.check li::before{content:"✓";position:absolute;left:0;top:6px;width:24px;height:24px;background:var(--amber);color:var(--ink);font-weight:700;text-align:center;line-height:24px}
+ 
+/* faq */
+details{background:var(--paper2);border:3px solid var(--ink);margin-bottom:12px}
+summary{cursor:pointer;padding:18px 24px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:.06em;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:28px;line-height:1;color:var(--red)}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 24px 20px;font-size:18px;line-height:1.6}
+ 
+/* parcours */
+.pgrid{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.pgrid img{width:100%;height:auto;display:block;border:3px solid var(--amber)}
+.kpi{padding:18px 0;border-bottom:1px solid #5C5649}
+.kpi .l{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.kpi .v{font-family:'Anton',sans-serif;font-size:36px;line-height:1.1}
+ 
+/* register */
+#participer{background:var(--red);color:var(--paper)}
+#participer .eyebrow{color:var(--paper)}
+.form{background:var(--ink);padding:32px;max-width:560px;border:3px solid var(--amber)}
+.form label{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px}
+.form .f{margin-bottom:18px}
+.fi{background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:12px 16px;font:17px 'Barlow',sans-serif;width:100%}
+.fi:focus{outline:none;border-color:var(--red)}
+.reg{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.reg>div{flex:1 1 360px;min-width:0}
+.infos{display:flex;flex-wrap:wrap;gap:24px 40px;margin-top:32px}
+.infos div{flex:1 1 200px}
+.infos .v{font-family:'Anton',sans-serif;font-size:32px;line-height:1.1}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+ 
+footer{padding:56px 24px 110px}
+footer ul{padding-left:20px;font-size:16px;line-height:1.8}
+ 
+/* floating cta */
+#float{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;text-align:center;background:var(--red);color:var(--paper);padding:14px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transform:translateY(140%);transition:transform .35s}
+#float.show{transform:none}
+@media(min-width:900px){#float{left:auto;right:24px;width:auto;padding:14px 28px}}
+ 
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important}
+ .reveal{opacity:1;transform:none}
+ html{scroll-behavior:auto}
+}
+
+/* ===== V2 : améliorations ===== */
+::selection{background:var(--red);color:var(--paper)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:200;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.hero h1{text-shadow:4px 4px 0 rgba(28,26,22,.14)}
+.hero h1 span{text-shadow:3px 3px 0 rgba(28,26,22,.2)}
+nav{box-shadow:0 3px 0 var(--ink)}
+nav .links{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}
+nav .links::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;position:relative}
+nav a.active:not(.cta){color:var(--amber)}
+nav a.active:not(.cta)::after{content:"";position:absolute;left:10px;right:10px;bottom:4px;height:3px;background:var(--amber)}
+@media(min-width:900px){nav .links{justify-content:center}}
+.ticker:hover div{animation-play-state:paused}
+.cards .reveal:nth-child(2){transition-delay:.08s}
+.cards .reveal:nth-child(3){transition-delay:.16s}
+.cards .reveal:nth-child(4){transition-delay:.24s}
+.berg .side{position:relative;overflow:hidden}
+.berg .side>*{position:relative;z-index:1}
+.berg .side::after{content:attr(data-n);position:absolute;right:-6px;bottom:-34px;font-family:'Anton',sans-serif;font-size:220px;line-height:1;color:rgba(255,246,221,.13);z-index:0}
+.berg{transition:transform .25s,box-shadow .25s}
+.berg:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.cd .n{font-variant-numeric:tabular-nums}
+.tip-ic{font-size:36px;line-height:1}
+#conseils{background:var(--paper)}
+.sub{font-family:'Anton',sans-serif;font-weight:400;font-size:36px;text-transform:uppercase;margin:56px 0 8px}
+textarea.fi{resize:vertical;min-height:80px}
+.fi:invalid:not(:placeholder-shown){border-color:var(--red)}
+.form .hint{font-size:14px;color:#BDB291;margin:12px 0 0}
+#toast{position:fixed;left:50%;bottom:88px;transform:translate(-50%,30px);background:var(--ink);color:var(--paper);padding:12px 22px;border:3px solid var(--amber);font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:18px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#totop{position:fixed;left:16px;bottom:16px;width:48px;height:48px;background:var(--ink);color:var(--amber);border:3px solid var(--amber);font-size:22px;cursor:pointer;z-index:80;opacity:0;pointer-events:none;transition:opacity .3s}
+#totop.show{opacity:1;pointer-events:auto}
+@media(max-width:899px){#totop{display:none}}
+.status{display:inline-block;background:var(--amber);color:var(--ink);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;margin-left:8px;vertical-align:middle}
+@media print{nav,#float,#totop,#progress,.ticker,.road,body::before{display:none!important}}
+
+
+#liste-bergs{padding-top:0}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.chip{appearance:none;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--paper2);border:3px solid var(--ink);padding:16px 18px;transition:transform .2s,box-shadow .2s,background .2s;position:relative}
+.chip .nm{padding-right:28px;font-family:'Anton',sans-serif;font-size:27px;line-height:1.05;text-transform:uppercase}
+.chip .sb{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:17px;color:var(--muted);min-height:1.2em}
+.chip .mt{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--red-d)}
+.chip .go{position:absolute;right:14px;top:12px;font-family:'Anton',sans-serif;font-size:22px;color:var(--red)}
+.chip:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ink);background:var(--amber)}
+.chip:hover .mt,.chip:hover .go{color:var(--ink)}
+dialog#bergDlg{border:3px solid var(--ink);background:var(--paper);color:var(--ink);padding:0;width:min(900px,calc(100vw - 20px));max-height:calc(100vh - 20px);box-shadow:10px 10px 0 var(--ink);overflow:auto;margin:auto}
+dialog#bergDlg::backdrop{background:rgba(28,26,22,.74)}
+.bd{padding:28px 28px 24px;position:relative}
+.bd-x{position:sticky;float:right;top:0;width:44px;height:44px;margin:-8px -8px 0 8px;border:3px solid var(--ink);background:var(--red);color:var(--paper);font-size:26px;line-height:1;cursor:pointer;z-index:3}
+.bd-x:hover{background:var(--ink)}
+.bd h3{margin:4px 0 0;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(36px,6vw,58px);line-height:1;text-transform:uppercase}
+.bd-sub{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.08em;text-transform:uppercase;color:var(--red-d);margin-top:6px}
+.tag{display:inline-block;background:var(--ink);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;margin-top:12px}
+.bd-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:20px 0}
+.bd-stat{background:var(--paper2);border:2px solid var(--ink);padding:10px 14px}
+.bd-stat b{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:34px;line-height:1.05}
+.bd-stat span{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bd-desc{font-size:19px;line-height:1.6;margin:0 0 20px;max-width:68ch}
+.bd-chart{background:#FFFBEE;border:2px solid var(--ink);margin:0}
+.bd-chart svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.bd-chart text{font-family:'Barlow Condensed',sans-serif;font-weight:700;fill:var(--ink)}
+.bd-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:12px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.bd-legend i{display:inline-block;width:14px;height:14px;margin-right:5px;vertical-align:-2px;border:1px solid rgba(0,0,0,.3)}
+.bd-note{font-size:14px;line-height:1.5;color:var(--muted);margin:14px 0 0}
+.bd-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px;flex-wrap:wrap}
+.bd-nav .btn{padding:10px 18px;font-size:18px}
+
+/* ===== V6 : fluidité du défilement ===== */
+@media (hover:none),(max-width:899px){body::before{display:none}}
+@media (hover:none){
+ .card:hover,.berg:hover,.btn:hover,.chip:hover,.stop:hover{transform:none;box-shadow:none}
+ .chip:hover{background:var(--paper2)}
+ .chip:hover .mt,.chip:hover .go{color:var(--red-d)}
+}
+.paused,.paused *{animation-play-state:paused!important}
+.reveal{will-change:opacity,transform}
+.reveal.in{will-change:auto}
+
+/* ===== V9 : illustration d'accueil agrandie ===== */
+header.hero .hero-grid{max-width:1400px;gap:32px 48px}
+header.hero .hero-grid>div:first-child{flex:1 1 400px}
+header.hero .hero-grid>div:last-child{flex:1.7 1 560px}
+.hero h1{font-size:clamp(50px,7vw,92px)}
+.hero img{box-shadow:8px 8px 0 var(--ink)}
+@media(min-width:1200px){.hero img{transform:rotate(1deg) scale(1.04)}.hero img:hover{transform:rotate(0) scale(1.04)}}
+@media(max-width:899px){header.hero .hero-grid>div:last-child{order:-1}.hero img{transform:rotate(1deg)}}
+
+/* ===== Terroirs : Wallonie picarde & Ardennes flamandes ===== */
+#terroirs{background:var(--paper2);border-top:4px solid var(--ink)}
+.terr-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.terr-tab{appearance:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.1em;text-transform:uppercase;padding:12px 22px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.terr-tab[aria-selected="true"]{background:var(--ink);color:var(--amber)}
+.terr-panel[hidden]{display:none}
+.terr-intro{display:flex;flex-wrap:wrap;gap:24px;margin-bottom:8px}
+.terr-intro p{flex:1 1 340px;min-width:0;margin:0;font-size:19px;line-height:1.6}
+.terr-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0 8px}
+.terr-fact{background:var(--ink);color:var(--paper);padding:14px 16px;border-bottom:4px solid var(--red)}
+.terr-fact b{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:28px;line-height:1.1;color:var(--amber)}
+.terr-fact span{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase}
+.terr-h{font-family:'Anton',sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;margin:44px 0 14px}
+.beers{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.beer{background:var(--paper);border:3px solid var(--ink);border-left:10px solid var(--amber);padding:16px 18px}
+.beer h4{margin:0 0 2px;font-family:'Anton',sans-serif;font-weight:400;font-size:25px;text-transform:uppercase}
+.beer .pl{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--red-d)}
+.beer p{margin:8px 0 0;font-size:16px;line-height:1.5}
+.terr-note{font-size:15px;color:var(--muted);margin-top:24px;max-width:75ch}
+
+/* ===== V3 : nouvelles fonctions ===== */
+[hidden]{display:none!important}
+.frise{position:relative;margin:72px 14px 8px;height:6px;background:var(--amber)}
+.frise .pt{position:absolute;top:50%;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:var(--red);color:var(--paper);border:3px solid var(--paper);font-family:'Anton',sans-serif;font-size:13px;line-height:22px;text-align:center;cursor:pointer;padding:0}
+.frise .pt:nth-child(odd){transform:translateY(-24px)}
+.frise .pt:nth-child(even){transform:translateY(24px)}
+.frise .pt:hover,.frise .pt:focus-visible{background:var(--amber);color:var(--ink)}
+.frise-ends{display:flex;justify-content:space-between;gap:12px;margin:48px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.etapes{list-style:none;padding:0;margin:20px 0 12px;border-top:1px solid #5C5649}
+.etapes li{border-bottom:1px solid #5C5649}
+.etape{display:grid;grid-template-columns:34px 1fr auto auto;gap:4px 14px;align-items:center;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:12px 6px;cursor:pointer}
+.etape:hover{background:#2A2720}
+.etape .n{font-family:'Anton',sans-serif;font-size:22px;color:var(--amber)}
+.etape .nm{font-family:'Anton',sans-serif;font-size:24px;text-transform:uppercase}
+.etape .km,.etape .hr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.etape .hr{color:var(--amber)}
+@media(max-width:520px){.etape{grid-template-columns:30px 1fr auto}.etape .km{display:none}}
+#map{height:min(640px,78vh);min-height:420px;border:3px solid var(--amber);background:#2A2720;margin-top:16px}
+.berg-map-marker{background:none!important;border:0!important;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.berg-map-marker svg{display:block;overflow:visible}
+.berg-map-marker:hover{z-index:900!important}
+.berg-map-marker:hover svg{transform:scale(1.18);transform-origin:50% 90%}
+.berg-map-marker svg{transition:transform .15s}
+.pt-marker{background:none!important;border:0!important}
+.pt-marker span{display:block;font-family:'Anton',sans-serif;font-size:12px;line-height:1;text-align:center;color:#fff;padding:5px 7px;border:2px solid #FFF6DD;border-radius:4px;box-shadow:0 2px 5px rgba(0,0,0,.45);white-space:nowrap}
+.map-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.map-tools label,.wrf-card label{display:inline-flex;align-items:center;gap:8px;cursor:pointer;background:#2A2720;border:2px solid #5C5649;padding:8px 14px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+.map-tools input,.wrf-card input{accent-color:var(--amber);width:18px;height:18px}
+.map-tools label:has(input:checked){border-color:var(--amber)}
+.wrf-intro{margin:28px 0 12px;font-size:17px;line-height:1.55;max-width:80ch;color:#E8DDB8}
+.wrf-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:0 0 4px}
+.wrf-card{background:#2A2720;border:2px solid #5C5649;border-left:10px solid var(--c);padding:12px 14px}
+.wrf-card .t{font-family:'Anton',sans-serif;font-size:26px;line-height:1;text-transform:uppercase}
+.wrf-card .m{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);margin:6px 0 10px}
+.wrf-card label{padding:5px 10px;font-size:15px;border-width:1px}
+.wrf-card .btn{padding:5px 10px;font-size:15px;margin-left:6px}
+.map-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.map-chip{appearance:none;cursor:pointer;background:#2A2720;color:var(--paper);border:2px solid #5C5649;padding:6px 12px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase}
+.map-chip:hover,.map-chip:focus-visible{border-color:var(--amber);color:var(--amber)}
+.map-chip b{display:inline-block;min-width:22px;height:22px;line-height:22px;margin-right:6px;text-align:center;color:#fff;background:var(--red);border-radius:50%;font-family:'Anton',sans-serif;font-weight:400;font-size:13px}
+.map-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:14px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#E8DDB8}
+.map-legend i{display:inline-block;width:14px;height:14px;margin-right:5px;vertical-align:-2px;border:1px solid rgba(255,255,255,.3)}
+.map-file{margin-top:14px;font-size:15px;color:#E8DDB8}
+.map-file input{color:inherit;max-width:100%}
+.leaflet-popup-content{font-family:'Barlow',sans-serif;font-size:15px;line-height:1.4;margin:12px 14px}
+.leaflet-popup-content strong{font-family:'Anton',sans-serif;font-weight:400;font-size:20px;text-transform:uppercase}
+.leaflet-tooltip.berg-map-label{background:var(--ink);border:1px solid var(--amber);border-radius:2px;color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;padding:3px 7px}
+.leaflet-tooltip.berg-map-label:before{display:none}
+#gpx-profile{margin-top:16px}
+#gpx-profile svg{display:block;width:100%;height:auto}
+#gpx-profile text{font-family:'Barlow Condensed',sans-serif;font-weight:700;fill:var(--ink)}
+.chk{display:flex!important;gap:10px;align-items:flex-start;font-family:'Barlow',sans-serif!important;font-weight:500!important;font-size:15px!important;letter-spacing:0!important;text-transform:none!important;line-height:1.4}
+.chk input{margin-top:3px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--red)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.cta-row .btn{padding:10px 16px;font-size:17px}
+#photos{background:var(--ink);color:var(--paper)}
+.pgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.pgal button{padding:0;border:3px solid var(--amber);background:#000;cursor:pointer;aspect-ratio:4/3;overflow:hidden}
+.pgal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.pgal button:hover img{transform:scale(1.04)}
+dialog#photoDlg{border:3px solid var(--ink);padding:0;background:var(--ink);color:var(--paper);width:min(1000px,calc(100vw - 20px));max-height:calc(100vh - 20px);margin:auto;overflow:auto}
+dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
+#photoDlg img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;background:#000}
+#photoDlg p{margin:0;padding:14px 18px;font-size:17px}
+#photoDlg .bd-x{position:absolute;top:8px;right:8px;float:none;margin:0}
+.calc{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin-top:12px}
+.calc form{flex:1 1 300px;min-width:0;background:var(--ink);color:var(--paper);padding:24px;border:3px solid var(--ink)}
+.calc label{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px}
+.calc .f{margin-bottom:16px}
+.calc-out{flex:1 1 360px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.calc-out .terr-fact b{font-size:32px}
+.quiz{max-width:760px;background:var(--paper2);border:3px solid var(--ink);padding:28px;box-shadow:8px 8px 0 var(--ink)}
+.quiz .qn{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--red-d)}
+.quiz h3{margin:6px 0 18px;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(26px,4vw,36px);line-height:1.1;text-transform:uppercase}
+.qopt{display:block;width:100%;text-align:left;margin:0 0 10px;padding:14px 16px;font:600 19px 'Barlow',sans-serif;background:var(--paper);color:var(--ink);border:3px solid var(--ink);cursor:pointer}
+.qopt:hover:not(:disabled){background:var(--amber)}
+.qopt.ok{background:#8fd18a;border-color:#1f6b2a}
+.qopt.ko{background:#f0a89d;border-color:var(--red-d)}
+.qopt:disabled{cursor:default;color:var(--ink)}
+.qexp{margin:14px 0;font-size:18px;line-height:1.5;min-height:1.5em}
+.qbar{height:8px;background:#d7c58e;margin-bottom:18px}.qbar i{display:block;height:100%;background:var(--red);transition:width .4s}
+.pwa-note{font-size:14px;color:#BDB291;margin-top:10px}
+#meteo-paves{font-size:30px}
+
+/* Vidéos des bergs */
+.bd-video{margin:20px 0 0}
+.bd-video h4{margin:0 0 10px;font-family:'Anton',sans-serif;font-weight:400;font-size:26px;text-transform:uppercase}
+.yt{position:relative;width:100%;aspect-ratio:16/9;border:3px solid var(--ink);background:#000;overflow:hidden}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:#000 center/cover no-repeat}
+.yt-play::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;line-height:76px;text-align:center;font-size:30px;color:var(--paper);background:var(--red);border:3px solid var(--paper);border-radius:50%}
+.yt-play:hover::after{background:var(--amber);color:var(--ink)}
+.yt-note{font-size:14px;color:var(--muted);margin:8px 0 0}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav aria-label="Navigation principale">
+  <div class="links">
+    <a href="./index.html">← L'événement</a>
+    <a href="#conseils">Conseils</a>
+    <a href="#flandrien">Le Flandrien</a>
+    <a href="#voix">Légendes</a>
+    <a href="#estaminets">Haltes</a>
+    <a href="#histoire">Histoire</a>
+    <a href="#terroirs">Terroirs</a>
+    <a href="#quiz">Quiz</a>
+    <a class="cta" href="./index.html#participer">Je viens !</a>
+  </div>
+</nav>
+<main id="contenu">
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="eyebrow">Samedi 3 avril 2027</div>
+    <h1 class="big">Pour aller plus loin</h1>
+    <p class="lead" style="margin-bottom:0">Conseils pour les pavés, plan de ravitaillement, histoire du Ronde et des terres traversées. Le détail de l'événement est sur <a href="./index.html">la page principale</a>.</p>
+  </div>
+</section>
+<!-- CONSEILS -->
+<section id="conseils">
+  <div class="wrap">
+    <div class="eyebrow">Savoir-faire</div>
+    <h2 class="big">Dompter les pavés</h2>
+    <p class="lead">Six réflexes de flandriens pour arriver en haut des bergs avec le sourire (et des poignets intacts).</p>
+    <div class="cards">
+      <div class="card reveal"><div class="tip-ic">🛞</div><h3>Pneus un peu mous</h3><p>En 28 mm ou plus, gonfle un peu moins que sur route lisse pour absorber les chocs. Teste ta pression avant le jour J.</p></div>
+      <div class="card reveal"><div class="tip-ic">⚙️</div><h3>Braquet souple</h3><p>Garde de quoi tourner les jambes sur 15 à 22 %. Un pignon de plus à l'arrière vaut mieux qu'une marche à pied.</p></div>
+      <div class="card reveal"><div class="tip-ic">🚴</div><h3>Reste assis, lance-toi</h3><p>Prends de l'élan avant le pied du berg, reste assis pour garder l'adhérence, et évite de zigzaguer sur les pavés.</p></div>
+      <div class="card reveal"><div class="tip-ic">✋</div><h3>Mains fermes, bras souples</h3><p>Pouces autour du cintre, bras détendus : les chocs passent dans les coudes, pas dans les poignets.</p></div>
+      <div class="card reveal"><div class="tip-ic">🛑</div><h3>Freine avant, pas dessus</h3><p>Ralentis avant les pavés en descente, surtout par temps humide. Garde une distance de sécurité dans le groupe.</p></div>
+      <div class="card reveal"><div class="tip-ic">🍌</div><h3>Mange avant d'avoir faim</h3><p>Une barre ou un gel toutes les 30 à 45 minutes, et bois régulièrement, même s'il fait frais.</p></div>
+    </div>
+
+    <h3 class="sub">Ton plan de ravitaillement</h3>
+    <p class="lead" style="margin-bottom:12px">Un ordre de grandeur pour les 141 km. À ajuster à ton ventre et à ton expérience.</p>
+    <div class="calc">
+      <form id="calc-form" onsubmit="return false">
+        <div class="f"><label for="calc-niveau">Ton allure</label>
+          <select class="fi" id="calc-niveau">
+            <option value="18">Tranquille (≈ 18 km/h)</option>
+            <option value="21" selected>Régulier (≈ 21 km/h)</option>
+            <option value="30">Soutenu (≈ 30 km/h)</option>
+          </select></div>
+        <div class="f"><label for="calc-meteo">Température</label>
+          <select class="fi" id="calc-meteo">
+            <option value="500">Froid (moins de 10 °C)</option>
+            <option value="650" selected>Doux (10 à 20 °C)</option>
+            <option value="800">Chaud (plus de 20 °C)</option>
+          </select></div>
+        <div class="f" style="margin-bottom:0"><label for="calc-glu">Glucides par heure</label>
+          <select class="fi" id="calc-glu">
+            <option value="40">40 g (prudent)</option>
+            <option value="60" selected>60 g (courant)</option>
+            <option value="80">80 g (entraîné)</option>
+          </select></div>
+      </form>
+      <div class="calc-out" id="calc-out" aria-live="polite"></div>
+    </div>
+    <p class="terr-note">Pause d'une heure au café comptée dans la durée. Repères généraux pour une sortie longue, pas un avis médical.</p>
+
+    <h3 class="sub">Préparer l'échéance</h3>
+    <p class="lead" style="margin-bottom:24px">Une trame indicative pour arriver prêt le 3 avril. À adapter à ton niveau.</p>
+    <div class="tl">
+      <div class="row reveal"><div class="y" style="font-size:28px">Nov. – Déc.</div><div class="t"><strong>La base.</strong> Sorties régulières à allure facile, une sortie longue par semaine, première approche du dénivelé.</div></div>
+      <div class="row reveal"><div class="y" style="font-size:28px">Janv. – Fév.</div><div class="t"><strong>Le volume.</strong> Allonge la sortie du week-end jusqu'à 100 km, ajoute des côtes répétées et du renforcement musculaire.</div></div>
+      <div class="row reveal"><div class="y" style="font-size:28px">Mars</div><div class="t"><strong>L'esprit des bergs.</strong> Sorties de 120 à 140 km avec du dénivelé et, si possible, quelques secteurs pavés pour t'habituer aux vibrations.</div></div>
+      <div class="row reveal"><div class="y" style="font-size:28px">Dernière semaine</div><div class="t"><strong>L'affûtage.</strong> Révision du vélo, pneus et chambres neufs, sorties courtes, bon sommeil. Le Ronde se gagne aussi avec de la fraîcheur.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLANDRIEN -->
+<section id="flandrien" style="background:#141310;color:var(--paper);border-top:4px solid var(--red)">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--red)">Studio Flandres-TV · Fiction</div>
+    <h2 class="big">Le briefing du Flandrien</h2>
+    <p class="lead">Notre mascotte fictive te donne ses conseils avant le départ. Clique, mets le son.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:36px;align-items:center">
+      <div class="studio" id="studio">
+        <div class="top"><span><i id="rec"></i><span id="rec-label" style="color:#777">STANDBY</span></span><span style="color:var(--amber)">FLANDRES-TV · LIVE</span></div>
+        <div class="stage">
+          <svg viewBox="0 0 300 240" style="width:100%;max-width:320px" aria-hidden="true">
+            <path d="M70 240C70 190 100 175 150 175s80 15 80 65z" fill="#203347" stroke="#1C1A16" stroke-width="3"/>
+            <path d="M110 177l40 63 40-63z" fill="#C23B22"/>
+            <text x="150" y="215" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="11" fill="#FFF6DD" letter-spacing="1">LE FLANDRIEN</text>
+            <rect x="135" y="140" width="30" height="40" fill="#E8B48B" stroke="#1C1A16" stroke-width="2.5"/>
+            <g id="head">
+              <ellipse cx="150" cy="115" rx="38" ry="46" fill="#F4C39E" stroke="#1C1A16" stroke-width="3"/>
+              <ellipse cx="137" cy="108" rx="4" ry="5" fill="#1C1A16"/><ellipse cx="163" cy="108" rx="4" ry="5" fill="#1C1A16"/>
+              <path d="M130 98q7-4 14 0M156 98q7-4 14 0" stroke="#1C1A16" stroke-width="2.5" fill="none"/>
+              <path d="M150 110l-4 14h7" stroke="#1C1A16" stroke-width="2.5" fill="none"/>
+              <path d="M132 126q18 6 36 0q-6 8-18 8t-18-8z" fill="#7a4a2a" opacity=".55"/>
+              <ellipse class="mouth" cx="150" cy="142" rx="10" ry="3" fill="#6B1E12" stroke="#1C1A16" stroke-width="2"/>
+              <path d="M106 100C106 50 130 40 150 40s44 10 44 60c0-8-8-22-44-22s-44 14-44 22z" fill="#C23B22" stroke="#1C1A16" stroke-width="3"/>
+              <ellipse cx="150" cy="46" rx="14" ry="5" fill="#E2951A"/>
+            </g>
+          </svg>
+          <div class="eq"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="bot">
+          <button class="btn btn-red" id="speak-btn" style="padding:10px 20px;font-size:18px;border-radius:4px">▶ Lancer le briefing</button>
+          <div style="font-family:'Barlow Condensed';font-size:14px;text-align:right"><span style="color:var(--amber);font-weight:700">AUDIO + ANIMATION</span><br><span id="speech-state">Prêt à diffuser</span></div>
+        </div>
+      </div>
+      <div style="flex:1 1 400px;min-width:0">
+        <div class="cond" style="display:inline-block;background:var(--red);font-size:14px;letter-spacing:.14em;padding:4px 10px;margin-bottom:12px">Transcription</div>
+        <p style="margin:0;font-family:'Barlow Condensed';font-weight:700;font-size:clamp(24px,3.2vw,32px);line-height:1.2;color:var(--cream)" id="script-text">« Cent quarante kilomètres, dix bergs, des pavés qui secouent jusqu'aux dents… Écoute le Flandrien : au pied du Koppenberg, reste calme, garde ton souffle et ne regarde pas la pente. Si tu dois poser le pied, pose-le avec le sourire. Ici, personne ne juge. À la fin, il y a des frites ! »</p>
+        <p style="margin-top:16px;font-size:14px;color:#A99E8B">Personnage et texte fictifs, créés pour cette page.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- VOIX -->
+<section id="voix">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--ink)">Ils en parlent</div>
+    <h2 class="big">Paroles de légendes</h2>
+    <p class="lead">Champions et observateurs face au mythe du Ronde.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:24px">
+      <figure class="quote reveal"><p>« L'enfer tout court. »</p><figcaption><strong>Fabian Cancellara</strong>, triple vainqueur (2010, 2013, 2014). Source : Le Temps.</figcaption></figure>
+      <figure class="quote reveal"><p>« Pour un Belge, gagner ici compte plus que porter le maillot jaune. »</p><figcaption><strong>Johan Museeuw</strong>, vainqueur à trois reprises. Source : Le Temps.</figcaption></figure>
+      <figure class="quote reveal"><p>« Pour les gens au bord de la route, c'est une fête. »</p><figcaption><strong>Tom Boonen</strong>, vainqueur en 2005, 2006 et 2012. Source : Rouleur, traduit de l'anglais.</figcaption></figure>
+      <figure class="quote reveal"><p>« Il rend le Tour des Flandres unique. »</p><figcaption><strong>Wout van Aert</strong>, à propos du Koppenberg. Source : L'Avenir.</figcaption></figure>
+      <figure class="quote reveal"><p>« C'est une course spéciale, probablement même la meilleure course d'un jour au monde. »</p><figcaption><strong>Tadej Pogačar</strong>, vainqueur en 2023. Source : Tour Magazin.</figcaption></figure>
+      <figure class="quote reveal"><p>« Tout le monde veut savoir quel temps il fera. Et tout le monde souhaite de la pluie. »</p><figcaption><strong>Bart Audoore</strong>, journaliste, Het Laatste Nieuws.</figcaption></figure>
+    </div>
+  </div>
+</section>
+ 
+<!-- ESTAMINET -->
+<section id="estaminets">
+  <div class="wrap">
+    <div class="eyebrow">Ravitaillement</div>
+    <h2 class="big">Les deux haltes</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:24px">
+      <div class="stop reveal">
+        <div class="cond" style="font-size:15px;letter-spacing:.12em;color:var(--red-d)">Kluisbergen · sur l'Oude Kwaremont</div>
+        <h3><a href="https://www.vrt.be/vrtnws/nl/2025/04/04/t-juiste-verzet/" target="_blank" rel="noopener" style="color:var(--ink)">'t Juiste Verzet</a></h3>
+        <p style="font-size:17px;line-height:1.55;margin:0 0 12px">Le wielercafé légendaire d'Annie Vermeulen. Poêle à bois, maillots et bidons de champions au mur. Le pèlerinage numéro un des fans de vélo.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=%27t+Juiste+Verzet+Kluisbergen" target="_blank" rel="noopener">Voir sur la carte</a>
+      </div>
+      <div class="stop reveal">
+        <div class="cond" style="font-size:15px;letter-spacing:.12em;color:var(--red-d)">Frasnes-lez-Anvaing · près de la Croisette</div>
+        <h3>Le Petit Sarlat</h3>
+        <p style="font-size:17px;line-height:1.55;margin:0 0 8px">Petite auberge de cuisine belge, dans un cadre champêtre. Une vraie table pour s'asseoir et reprendre des forces.</p>
+        <p style="font-size:17px;line-height:1.55;margin:0 0 12px"><strong>Longue Rue 8, 7910 Frasnes-lez-Anvaing</strong></p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Le+Petit+Sarlat+Longue+Rue+8+7910+Frasnes-lez-Anvaing" target="_blank" rel="noopener">Voir sur la carte</a>
+      </div>
+    </div>
+    <p style="margin-top:20px;font-size:16px;color:var(--muted)">Horaires et réservations à confirmer auprès de l'établissement avant le 3 avril.</p>
+  </div>
+</section>
+ 
+<!-- HISTOIRE -->
+<section id="histoire" class="dark">
+  <div class="wrap">
+    <div class="eyebrow">Chapitre 1</div>
+    <h2 class="big">Un Monument né en 1913</h2>
+    <p class="lead">En mai 1913, le journal Sportwereld lance une course à la fois commerciale et flamande. Reconnue par l'UCI comme l'un des cinq Monuments du cyclisme, elle trône au sommet du calendrier UCI WorldTour.</p>
+    <div class="tl">
+      <div class="row reveal"><div class="y">1913</div><div class="t"><strong>Première édition</strong>, gagnée par Paul Deman.</div></div>
+      <div class="row reveal"><div class="y">1919</div><div class="t"><strong>Le train de Van Lerberghe.</strong> Il aurait pris son vélo sur l'épaule pour passer sous un train à un passage à niveau, puis gagné avec 15 minutes d'avance. La légende lui prête un mot à l'arrivée : « Je suis en avance d'une demi-journée. »</div></div>
+      <div class="row reveal"><div class="y">1976</div><div class="t"><strong>Le Koppenberg entre en scène.</strong> Seuls cinq coureurs le franchissent en selle. Eddy Merckx doit marcher dans la partie la plus raide.</div></div>
+      <div class="row reveal"><div class="y">1987</div><div class="t"><strong>Le Koppenberg est rayé de la carte</strong> après l'incident impliquant Jesper Skibby. Il revient en 2002.</div></div>
+      <div class="row reveal"><div class="y">1989</div><div class="t"><strong>L'ancrage dans les classements UCI.</strong> De la Coupe du Monde sur route de 1989 à l'actuel calendrier UCI WorldTour, le Ronde reste l'épreuve de référence des spécialistes des monts pavés.</div></div>
+      <div class="row reveal"><div class="y">2012</div><div class="t"><strong>Arrivée à Oudenaarde.</strong> Les éditions récentes alignent de 17 à 19 côtes sur environ 265 km.</div></div>
+      <div class="row reveal"><div class="y">3 fois</div><div class="t"><strong>Le club des huit.</strong> Buysse, Magni, Leman, Museeuw, Boonen, Cancellara, van der Poel et Pogačar ont tous gagné trois fois.</div></div>
+    </div>
+ 
+    <h3 class="anton" style="font-size:40px;margin:64px 0 24px;color:var(--amber)">La mythologie</h3>
+    <div class="cards">
+      <div class="card reveal"><h3>Le Flandrien</h3><p>Le mot désignait à l'origine des ouvriers wallons de la sidérurgie. Karel Van Wijnendaele le reprend dans les années 1920 pour qualifier un coureur tenace et généreux.</p></div>
+      <div class="card reveal"><h3>Le lion noir</h3><p>La course est pensée pour promouvoir l'identité flamande : le lion noir sur fond jaune flotte partout le long du parcours.</p></div>
+      <div class="card reveal"><h3>La fête</h3><p>Plus d'un million de personnes se massent le long du parcours, avec des dizaines de milliers de fans sur le Kwaremont.</p></div>
+      <div class="card reveal"><h3>Briek Schotte</h3><p>Né en 1919, il a disputé 20 éditions consécutives, en a remporté deux et terminé six fois sur le podium.</p></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- LILLE -->
+<section id="lille">
+  <div class="wrap">
+    <div class="eyebrow">Le point de départ</div>
+    <h2 class="big">Rijsel, capitale des Flandres</h2>
+    <p class="lead">Rijsel, c'est Lille en flamand. Avant d'être française, la ville a été flamande, bourguignonne puis espagnole : nous ne partons pas à l'étranger, nous remontons vers l'ancienne Flandre.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:40px">
+      <div class="tl" style="flex:1 1 460px;min-width:0">
+        <div class="row reveal"><div class="y" style="font-size:32px">1066</div><div class="t">Première mention écrite de la ville, appelée Isla, dans une charte de la collégiale Saint-Pierre.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:32px">1369</div><div class="t">Lille passe au duché de Bourgogne : Marguerite III de Flandre épouse Philippe le Hardi.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:32px">1500-1667</div><div class="t">Lille partage l'histoire des Pays-Bas espagnols.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:32px">1667</div><div class="t">Conquête par les armées de Louis XIV, avec Vauban, qui fera construire la citadelle.</div></div>
+      </div>
+      <aside class="dark reveal" style="flex:1 1 380px;min-width:0;padding:36px;align-self:flex-start">
+        <div class="eyebrow">La touche bourguignonne</div>
+        <h3 class="anton" style="margin:8px 0 16px;font-size:40px;line-height:1.05">Le palais Rihour</h3>
+        <p style="font-size:18px;line-height:1.6">En 1450, Philippe le Bon décide de bâtir une nouvelle demeure princière. Les travaux commencent en 1453 et s'achèvent sous Charles le Téméraire. Le Banquet du Faisan s'y tient le 17 février 1454.</p>
+        <p style="font-size:18px;line-height:1.6;margin-bottom:0">Il en reste des pièces gothiques où loge l'Office de Tourisme. Entrée libre, tous les jours de 10 h à 17 h 30, métro Rihour. Un bon endroit pour un café avant de rouler.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+ 
+<!-- TERROIRS -->
+<section id="terroirs">
+  <div class="wrap">
+    <div class="eyebrow">Les terres traversées</div>
+    <h2 class="big">Deux pays, une même colline</h2>
+    <p class="lead">Le parcours quitte la métropole lilloise, longe l'Escaut et grimpe dans deux régions voisines : la Wallonie picarde, côté francophone, et les Ardennes flamandes, côté néerlandophone. Même relief, mêmes pavés, mais deux langues, deux histoires et deux cartes de bières.</p>
+
+    <div class="terr-tabs" role="tablist" aria-label="Choisir une région">
+      <button class="terr-tab" role="tab" id="tab-wp" aria-controls="pan-wp" aria-selected="true">Wallonie picarde</button>
+      <button class="terr-tab" role="tab" id="tab-af" aria-controls="pan-af" aria-selected="false" tabindex="-1">Ardennes flamandes</button>
+    </div>
+
+    <!-- WALLONIE PICARDE -->
+    <div class="terr-panel" role="tabpanel" id="pan-wp" aria-labelledby="tab-wp">
+      <div class="terr-intro">
+        <p>La Wallonie picarde occupe l'ouest de la province de Hainaut, collée à la frontière française et à la Flandre. Sa capitale historique est Tournai, sur l'Escaut. On y parle français, avec une forte tradition du picard. Notre parcours y passe par le Mont Saint-Aubert, le Mont de l'Enclus, la Croisette et le Pays des Collines.</p>
+        <p>C'est une terre de transition : plaines agricoles au nord de Tournai, puis un relief de collines boisées vers Frasnes-lez-Anvaing, Flobecq et Ellezelles, où le Parc naturel du Pays des Collines protège bocages, sentiers et petites routes.</p>
+      </div>
+      <div class="terr-facts">
+        <div class="terr-fact"><b>Tournai</b><span>Capitale historique</span></div>
+        <div class="terr-fact"><b>Escaut</b><span>Fleuve structurant</span></div>
+        <div class="terr-fact"><b>Picard</b><span>Langue régionale</span></div>
+        <div class="terr-fact"><b>UNESCO</b><span>Cathédrale &amp; beffroi</span></div>
+      </div>
+
+      <h3 class="terr-h">Histoire</h3>
+      <div class="tl">
+        <div class="row reveal"><div class="y" style="font-size:30px">Antiquité</div><div class="t"><strong>Turnacum, cité romaine.</strong> Tournai est l'une des plus anciennes villes de Belgique, établie sur l'Escaut le long d'un axe romain majeur.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">Ve siècle</div><div class="t"><strong>Berceau mérovingien.</strong> Tournai est un centre du royaume franc. La tombe du roi Childéric, père de Clovis, y a été découverte au XVIIe siècle.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">XIIe siècle</div><div class="t"><strong>La cathédrale Notre-Dame.</strong> Chantier roman puis gothique, aujourd'hui classé à l'UNESCO, comme le beffroi, l'un des plus anciens de Belgique.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">1745</div><div class="t"><strong>Bataille de Fontenoy.</strong> Dans la campagne tournaisienne, victoire française pendant la guerre de Succession d'Autriche.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">XIXe siècle</div><div class="t"><strong>Pierre, textile, agriculture.</strong> La pierre bleue de Tournai, la carrière et l'industrie rurale façonnent villages et paysages.</div></div>
+      </div>
+
+      <h3 class="terr-h">Topographie</h3>
+      <div class="cards">
+        <div class="card reveal"><div class="ic">🏞️</div><h3>Une vallée, des collines</h3><p>L'Escaut traverse Tournai, puis le terrain se relève en une succession de collines peu élevées mais abruptes par endroits, héritées de dépôts sableux et argileux.</p></div>
+        <div class="card reveal"><div class="ic">⛰️</div><h3>Mont Saint-Aubert</h3><p>Une butte isolée au-dessus de Tournai, couronnée par un sanctuaire. Les vues sur la plaine y sont dégagées, la montée est régulière et soutenue.</p></div>
+        <div class="card reveal"><div class="ic">🌳</div><h3>Pays des Collines</h3><p>Bocages, bois et petites routes sinueuses entre Frasnes-lez-Anvaing, Flobecq et Ellezelles. La Croisette en est un bel exemple.</p></div>
+      </div>
+
+      <h3 class="terr-h">Lien avec le cyclisme</h3>
+      <p class="bd-desc" style="max-width:72ch">La Wallonie picarde est le prolongement naturel des classiques flandriennes. Les mêmes collines, de part et d'autre de la frontière linguistique, servent de terrain de jeu aux coureurs et aux cyclos : on y croise des parcours d'entraînement, des courses locales et les passages réguliers de grandes épreuves du début de saison, qui empruntent le Mont de l'Enclus, la Croisette ou leurs voisines. Plus au sud de la métropole lilloise, le Paris-Roubaix partage avec elle l'esprit des pavés et des classiques du Nord.</p>
+
+      <h3 class="terr-h">Gastronomie</h3>
+      <div class="cards">
+        <div class="card reveal"><div class="ic">🍟</div><h3>La friterie, institution</h3><p>Les frites à la graisse de bœuf, la sauce et le fricadelle sont un rituel avant et après la sortie.</p></div>
+        <div class="card reveal"><div class="ic">🥘</div><h3>Cuisine du terroir</h3><p>Carbonade à la bière, plats mijotés, volailles et produits de la ferme : une cuisine de fermes et d'estaminets, généreuse et sans chichis.</p></div>
+        <div class="card reveal"><div class="ic">🎭</div><h3>Géants et ducasses</h3><p>À Ath, la Ducasse et ses géants processionnels sont inscrits au patrimoine immatériel de l'UNESCO. Les fêtes de village rythment l'année.</p></div>
+      </div>
+
+      <h3 class="terr-h">Les bières</h3>
+      <div class="beers">
+        <div class="beer reveal"><h4>Saison Dupont</h4><div class="pl">Brasserie Dupont · Tourpes (Leuze)</div><p>La saison de référence : sèche, houblonnée, très désaltérante. Brassée à la ferme depuis le XIXe siècle.</p></div>
+        <div class="beer reveal"><h4>Cuvée des Trolls · Bush</h4><div class="pl">Brasserie Dubuisson · Pipaix</div><p>Une des plus anciennes brasseries de Wallonie, connue pour la Bush, forte et ambrée.</p></div>
+        <div class="beer reveal"><h4>Quintine · Hercule</h4><div class="pl">Brasserie Ellezelloise · Ellezelles</div><p>Brasserie du Pays des Collines, liée à la mythologie des sorcières d'Ellezelles.</p></div>
+        <div class="beer reveal"><h4>Brunehaut</h4><div class="pl">Brasserie de Brunehaut · Rongy</div><p>Spécialiste des bières sans gluten, à deux pas de Tournai.</p></div>
+        <div class="beer reveal"><h4>Tournay</h4><div class="pl">Brasserie Cazeau · Templeuve</div><p>Une brasserie de village tournaisienne, tradition familiale et recettes régionales.</p></div>
+      </div>
+    </div>
+
+    <!-- ARDENNES FLAMANDES -->
+    <div class="terr-panel" role="tabpanel" id="pan-af" aria-labelledby="tab-af" hidden>
+      <div class="terr-intro">
+        <p>Les Ardennes flamandes (Vlaamse Ardennen) n'ont de commun avec les vraies Ardennes que le nom : ce sont des collines de la province de Flandre-Orientale, autour d'Audenarde (Oudenaarde), Renaix (Ronse), Maarkedal et Kluisbergen. Un paysage vallonné de prairies, de bois et de villages, où se joue chaque printemps le Tour des Flandres.</p>
+        <p>Les collines sont modestes en altitude, mais leurs pentes courtes et leurs pavés en font un terrain redoutable. C'est ici que se concentrent la plupart des bergs du Ronde : Oude Kwaremont, Paterberg, Koppenberg, Taaienberg.</p>
+      </div>
+      <div class="terr-facts">
+        <div class="terr-fact"><b>Audenarde</b><span>Arrivée du Ronde</span></div>
+        <div class="terr-fact"><b>Escaut</b><span>Coule à Audenarde</span></div>
+        <div class="terr-fact"><b>Néerlandais</b><span>Langue locale</span></div>
+        <div class="terr-fact"><b>Bergs</b><span>Pavés et pentes courtes</span></div>
+      </div>
+
+      <h3 class="terr-h">Histoire</h3>
+      <div class="tl">
+        <div class="row reveal"><div class="y" style="font-size:30px">Moyen Âge</div><div class="t"><strong>Audenarde, ville drapière.</strong> Comme toute la Flandre, la région prospère grâce au textile. Audenarde est célèbre pour ses tapisseries.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">XVIe siècle</div><div class="t"><strong>L'hôtel de ville gothique d'Audenarde</strong>, joyau de style flamboyant, témoigne de cette richesse urbaine.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">1708</div><div class="t"><strong>Bataille d'Audenarde.</strong> Pendant la guerre de Succession d'Espagne, les troupes de Marlborough et du prince Eugène battent les Français.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">XIXe siècle</div><div class="t"><strong>Renaix, ville textile.</strong> L'industrie du textile s'y développe, avec ses ouvriers, ses usines et ses coopératives.</div></div>
+        <div class="row reveal"><div class="y" style="font-size:30px">1913</div><div class="t"><strong>Naissance du Ronde.</strong> La première édition lance l'histoire sportive de la région, avec le lion de Flandre pour emblème.</div></div>
+      </div>
+
+      <h3 class="terr-h">Topographie</h3>
+      <div class="cards">
+        <div class="card reveal"><div class="ic">🏔️</div><h3>Des buttes, pas des montagnes</h3><p>Les sommets dépassent à peine 150 mètres, mais les pentes sont raides et rapprochées, ce qui crée ces murs bien connus.</p></div>
+        <div class="card reveal"><div class="ic">🌾</div><h3>Prairies et chemins creux</h3><p>Petites routes agricoles, chemins pavés et talus boisés. Les pavés viennent d'anciens chemins de ferme, d'où leur irrégularité.</p></div>
+        <div class="card reveal"><div class="ic">🌊</div><h3>L'Escaut</h3><p>Le fleuve passe à Audenarde et sert de repère à la course, qui s'y termine. À l'est de la région, la Dendre dessine une autre vallée.</p></div>
+      </div>
+
+      <h3 class="terr-h">Lien avec le cyclisme</h3>
+      <div class="cards">
+        <div class="card reveal"><div class="ic">🏁</div><h3>Ville d'arrivée</h3><p>Depuis 2012, le Tour des Flandres arrive à Audenarde. C'est aussi le siège du musée consacré au Ronde, le Centrum Ronde van Vlaanderen.</p></div>
+        <div class="card reveal"><div class="ic">🚴</div><h3>Un calendrier de classiques</h3><p>Omloop Het Nieuwsblad, E3, Dwars door Vlaanderen : chaque printemps, les mêmes collines servent de décor à plusieurs courses.</p></div>
+        <div class="card reveal"><div class="ic">☕</div><h3>Wielercafés</h3><p>Les cafés de cyclistes, comme 't Juiste Verzet sur l'Oude Kwaremont, font partie du paysage et du rituel des fans.</p></div>
+      </div>
+
+      <h3 class="terr-h">Gastronomie</h3>
+      <div class="cards">
+        <div class="card reveal"><div class="ic">🥧</div><h3>Mattentaart</h3><p>Spécialité de Grammont (Geraardsbergen), cette tarte au lait caillé est la douceur incontournable des lieux : la ville est aussi celle du célèbre Muur.</p></div>
+        <div class="card reveal"><div class="ic">🍲</div><h3>Waterzooi &amp; carbonade</h3><p>Plats mijotés flamands, au poulet ou au bœuf et à la bière, souvent servis avec des frites.</p></div>
+        <div class="card reveal"><div class="ic">🍟</div><h3>Frites et sauces</h3><p>Frites bien dorées, mayonnaise et sauces maison : le repas d'après-course par excellence.</p></div>
+      </div>
+
+      <h3 class="terr-h">Les bières</h3>
+      <div class="beers">
+        <div class="beer reveal"><h4>Liefmans</h4><div class="pl">Audenarde</div><p>Brasserie historique, spécialiste des bruns acides et des bières aux fruits comme la Kriek.</p></div>
+        <div class="beer reveal"><h4>Oudenaards bruin</h4><div class="pl">Style local</div><p>Le brun d'Audenarde, de fermentation mixte, fruité et légèrement acide, très typique de la Flandre-Orientale.</p></div>
+        <div class="beer reveal"><h4>Bière d'abbaye</h4><div class="pl">À l'arrivée</div><p>Notre rituel : une belle bière d'abbaye avec les frites pour célébrer les 141 km.</p></div>
+      </div>
+    </div>
+
+    <p class="terr-note">Repères historiques et gastronomiques indicatifs, à vérifier avant publication. Les noms et lieux de brasseries peuvent évoluer.</p>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="eyebrow">Pour t'échauffer</div>
+    <h2 class="big">Le quiz du Flandrien</h2>
+    <p class="lead">Huit questions sur le Ronde et ses monts. Les réponses sont dans la page.</p>
+    <div class="quiz" id="quiz-box" aria-live="polite"></div>
+  </div>
+</section>
+
+
+</main>
+<footer>
+  <div class="wrap">
+    <p style="font-size:18px"><a href="./index.html">← Retour à l'événement : Le premier Tour des Flandres cyclo depuis Lille</a></p>
+    <p style="font-size:16px;line-height:1.6;max-width:80ch;color:var(--muted)">Brochure cyclo commémorative non affiliée aux organisateurs officiels de Flanders Classics. Repères historiques et gastronomiques indicatifs.</p>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+const TOTAL_KM = 141.74;
+function toast(t) { const el = document.getElementById('toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2600); }
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+/* Flandrien voice */
+const studio = document.getElementById('studio'), btn = document.getElementById('speak-btn');
+function visuals(on) {
+  studio.classList.toggle('talk', on);
+  document.getElementById('rec').classList.toggle('on', on);
+  const rl = document.getElementById('rec-label');
+  rl.textContent = on ? 'ON AIR' : 'STANDBY'; rl.style.color = on ? '#C23B22' : '#777';
+  btn.textContent = on ? '⏸ Arrêter' : '▶ Lancer le briefing';
+  document.getElementById('speech-state').textContent = on ? 'Diffusion en cours…' : 'Prêt à diffuser';
+}
+btn.addEventListener('click', () => {
+  if (!('speechSynthesis' in window)) return alert('Ton navigateur ne supporte pas la synthèse vocale.');
+  if (speechSynthesis.speaking) { speechSynthesis.cancel(); visuals(false); return; }
+  const u = new SpeechSynthesisUtterance(document.getElementById('script-text').textContent.replace(/[«»]/g, ''));
+  u.lang = 'fr-FR'; u.rate = 1.03;
+  u.onstart = () => visuals(true); u.onend = u.onerror = () => visuals(false);
+  speechSynthesis.speak(u);
+});
+ 
+/* ===== Onglets Terroirs (clavier inclus) ===== */
+(function () {
+  const tabs = [...document.querySelectorAll('.terr-tab')];
+  function select(t, focus) {
+    tabs.forEach(o => {
+      const on = o === t;
+      o.setAttribute('aria-selected', on ? 'true' : 'false');
+      o.tabIndex = on ? 0 : -1;
+      document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+    });
+    document.querySelectorAll('#' + t.getAttribute('aria-controls') + ' .reveal').forEach(el => el.classList.add('in'));
+    if (focus) t.focus();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t, false));
+    t.addEventListener('keydown', e => {
+      let j = -1;
+      if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') j = (i + tabs.length - 1) % tabs.length;
+      else if (e.key === 'Home') j = 0;
+      else if (e.key === 'End') j = tabs.length - 1;
+      if (j >= 0) { e.preventDefault(); select(tabs[j], true); }
+    });
+  });
+})();
+
+/* ===== Calculateur de ravitaillement ===== */
+(function () {
+  const out = document.getElementById('calc-out'); if (!out) return;
+  const ids = ['calc-niveau', 'calc-meteo', 'calc-glu'];
+  function run() {
+    const vit = +document.getElementById('calc-niveau').value, liq = +document.getElementById('calc-meteo').value, glu = +document.getElementById('calc-glu').value;
+    const roule = TOTAL_KM / vit, total = roule + 1;
+    const tot = Math.round(glu * roule), gels = Math.ceil(tot / 2 / 25), barres = Math.ceil(tot / 2 / 35);
+    const ml = Math.round(liq * roule / 100) * 100, bidons = Math.ceil(ml / 750);
+    const hm = x => Math.floor(x) + ' h ' + String(Math.round((x % 1) * 60)).padStart(2, '0');
+    const t = [[hm(roule), 'En selle'], [hm(total), 'Avec la pause'], [tot + ' g', 'Glucides à emporter'], [gels + ' gels', '≈ 25 g chacun'], [barres + ' barres', '≈ 35 g chacune'], [(ml / 1000).toFixed(1).replace('.', ',') + ' L', 'Liquide, ' + bidons + ' bidons de 75 cl']];
+    out.innerHTML = t.map(x => '<div class="terr-fact"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('');
+  }
+  ids.forEach(i => document.getElementById(i).addEventListener('change', run)); run();
+})();
+
+/* ===== Quiz du Flandrien ===== */
+(function () {
+  const box = document.getElementById('quiz-box'); if (!box) return;
+  const Q = [
+    { q: 'En quelle année a eu lieu la première édition du Tour des Flandres ?', o: ['1905', '1913', '1919', '1927'], a: 1, e: 'Le journal Sportwereld lance la course en 1913.' },
+    { q: 'Qui a remporté cette première édition ?', o: ['Paul Deman', 'Briek Schotte', 'Tom Boonen', 'Johan Museeuw'], a: 0, e: 'Paul Deman a gagné en 1913.' },
+    { q: 'Quelle est la pente maximale du Koppenberg ?', o: ['12 %', '17 %', '22 %', '30 %'], a: 2, e: 'Le Koppenberg culmine à 22 %, sur 600 mètres.' },
+    { q: 'Avant 1986, le Paterberg était…', o: ['Une voie ferrée', 'Un chemin non revêtu pour tracteurs', 'Une route nationale asphaltée', 'Un canal comblé'], a: 1, e: 'Un agriculteur fan de la course a proposé de garder les pavés.' },
+    { q: 'Dans quelle ville le Ronde arrive-t-il depuis 2012 ?', o: ['Gand', 'Bruges', 'Audenarde', 'Anvers'], a: 2, e: 'Depuis 2012, l\'arrivée est à Audenarde (Oudenaarde).' },
+    { q: 'Quel champion a dû poser le pied sur le Koppenberg en 1976 ?', o: ['Eddy Merckx', 'Tom Boonen', 'Fabian Cancellara', 'Peter Sagan'], a: 0, e: 'Même Eddy Merckx a dû marcher dans la partie la plus raide.' },
+    { q: 'Combien de coureurs ont franchi le Koppenberg en selle en 1976 ?', o: ['Un seul', 'Cinq', 'Vingt', 'Tous'], a: 1, e: 'Seuls cinq coureurs l\'ont gravi sans poser le pied.' },
+    { q: 'Quel est le plus long des trois monts emblématiques ?', o: ['Oude Kwaremont', 'Paterberg', 'Koppenberg', 'Muziekberg'], a: 0, e: 'L\'Oude Kwaremont mesure 2,2 km, contre 360 m pour le Paterberg.' }
+  ];
+  let i = 0, score = 0;
+  function show() {
+    if (i >= Q.length) {
+      const msg = score >= 7 ? 'Digne d\'un Flandrien !' : score >= 4 ? 'Belle sortie, il reste quelques bergs à reconnaître.' : 'Reviens relire l\'histoire du Ronde, tu y es presque.';
+      box.innerHTML = '<div class="qn">Résultat</div><h3>' + score + ' / ' + Q.length + '</h3><p class="qexp">' + msg + '</p><div class="cta-row"><button class="btn btn-red" type="button" id="q-again">Rejouer</button><button class="btn btn-ink" type="button" id="q-share">Partager mon score</button></div>';
+      document.getElementById('q-again').onclick = () => { i = 0; score = 0; show(); };
+      document.getElementById('q-share').onclick = async () => {
+        const txt = 'J\'ai fait ' + score + '/' + Q.length + ' au quiz du Flandrien ! ' + location.href;
+        try { if (navigator.share) await navigator.share({ text: txt }); else { await navigator.clipboard.writeText(txt); toast('Score copié'); } } catch (e) {}
+      };
+      return;
+    }
+    const q = Q[i];
+    box.innerHTML = '<div class="qbar"><i style="width:' + (i / Q.length * 100) + '%"></i></div><div class="qn">Question ' + (i + 1) + ' / ' + Q.length + '</div><h3>' + q.q + '</h3>' +
+      q.o.map((o, k) => '<button class="qopt" type="button" data-k="' + k + '">' + o + '</button>').join('') + '<p class="qexp" id="qexp"></p><div id="qnext"></div>';
+    box.querySelectorAll('.qopt').forEach(b => b.addEventListener('click', () => {
+      const k = +b.dataset.k; if (k === q.a) score++;
+      box.querySelectorAll('.qopt').forEach((x, n) => { x.disabled = true; if (n === q.a) x.classList.add('ok'); else if (n === k) x.classList.add('ko'); });
+      document.getElementById('qexp').textContent = (k === q.a ? 'Bravo ! ' : 'Raté. ') + q.e;
+      document.getElementById('qnext').innerHTML = '<button class="btn btn-ink" type="button" id="q-next">' + (i === Q.length - 1 ? 'Voir mon score' : 'Question suivante') + '</button>';
+      const nx = document.getElementById('q-next'); nx.focus(); nx.onclick = () => { i++; show(); };
+    }));
+  }
+  show();
+})();
+
+
+</script>
+</body>
+</html>
