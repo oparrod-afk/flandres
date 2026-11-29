@@ -354,7 +354,7 @@ footer ul{padding-left:20px;font-size:16px;line-height:1.8}
  .reveal{opacity:1;transform:none}
  html{scroll-behavior:auto}
 }
- 
+
 /* ===== V2 : améliorations ===== */
 ::selection{background:var(--red);color:var(--paper)}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;
@@ -394,8 +394,8 @@ textarea.fi{resize:vertical;min-height:80px}
 @media(max-width:899px){#totop{display:none}}
 .status{display:inline-block;background:var(--amber);color:var(--ink);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;margin-left:8px;vertical-align:middle}
 @media print{nav,#float,#totop,#progress,.ticker,.road,body::before{display:none!important}}
- 
- 
+
+
 #liste-bergs{padding-top:0}
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .chip{appearance:none;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--paper2);border:3px solid var(--ink);padding:16px 18px;transition:transform .2s,box-shadow .2s,background .2s;position:relative}
@@ -426,7 +426,7 @@ dialog#bergDlg::backdrop{background:rgba(28,26,22,.74)}
 .bd-note{font-size:14px;line-height:1.5;color:var(--muted);margin:14px 0 0}
 .bd-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px;flex-wrap:wrap}
 .bd-nav .btn{padding:10px 18px;font-size:18px}
- 
+
 /* ===== V6 : fluidité du défilement ===== */
 @media (hover:none),(max-width:899px){body::before{display:none}}
 @media (hover:none){
@@ -437,7 +437,7 @@ dialog#bergDlg::backdrop{background:rgba(28,26,22,.74)}
 .paused,.paused *{animation-play-state:paused!important}
 .reveal{will-change:opacity,transform}
 .reveal.in{will-change:auto}
- 
+
 /* ===== V9 : illustration d'accueil agrandie ===== */
 header.hero .hero-grid{max-width:1400px;gap:32px 48px}
 header.hero .hero-grid>div:first-child{flex:1 1 400px}
@@ -446,7 +446,7 @@ header.hero .hero-grid>div:last-child{flex:1.7 1 560px}
 .hero img{box-shadow:8px 8px 0 var(--ink)}
 @media(min-width:1200px){.hero img{transform:rotate(1deg) scale(1.04)}.hero img:hover{transform:rotate(0) scale(1.04)}}
 @media(max-width:899px){header.hero .hero-grid>div:last-child{order:-1}.hero img{transform:rotate(1deg)}}
- 
+
 /* ===== Terroirs : Wallonie picarde & Ardennes flamandes ===== */
 #terroirs{background:var(--paper2);border-top:4px solid var(--ink)}
 .terr-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
@@ -466,7 +466,7 @@ header.hero .hero-grid>div:last-child{flex:1.7 1 560px}
 .beer .pl{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--red-d)}
 .beer p{margin:8px 0 0;font-size:16px;line-height:1.5}
 .terr-note{font-size:15px;color:var(--muted);margin-top:24px;max-width:75ch}
- 
+
 /* ===== V3 : nouvelles fonctions ===== */
 [hidden]{display:none!important}
 .frise{position:relative;margin:72px 14px 8px;height:6px;background:var(--amber)}
@@ -484,9 +484,35 @@ header.hero .hero-grid>div:last-child{flex:1.7 1 560px}
 .etape .km,.etape .hr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 .etape .hr{color:var(--amber)}
 @media(max-width:520px){.etape{grid-template-columns:30px 1fr auto}.etape .km{display:none}}
-#map{height:440px;border:3px solid var(--amber);background:#2A2720;margin-top:16px}
-.berg-map-marker{background:var(--red);border:2px solid var(--paper);border-radius:50%;color:var(--paper);font-family:'Anton',sans-serif;font-size:14px;line-height:26px;text-align:center;width:30px!important;height:30px!important;box-shadow:0 2px 6px rgba(0,0,0,.45)}
-.berg-map-marker span{display:block}
+#map{height:min(640px,78vh);min-height:420px;border:3px solid var(--amber);background:#2A2720;margin-top:16px}
+.berg-map-marker{background:none!important;border:0!important;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.berg-map-marker svg{display:block;overflow:visible}
+.berg-map-marker:hover{z-index:900!important}
+.berg-map-marker:hover svg{transform:scale(1.18);transform-origin:50% 90%}
+.berg-map-marker svg{transition:transform .15s}
+.pt-marker{background:none!important;border:0!important}
+.pt-marker span{display:block;font-family:'Anton',sans-serif;font-size:12px;line-height:1;text-align:center;color:#fff;padding:5px 7px;border:2px solid #FFF6DD;border-radius:4px;box-shadow:0 2px 5px rgba(0,0,0,.45);white-space:nowrap}
+.map-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.map-tools label,.wrf-card label{display:inline-flex;align-items:center;gap:8px;cursor:pointer;background:#2A2720;border:2px solid #5C5649;padding:8px 14px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+.map-tools input,.wrf-card input{accent-color:var(--amber);width:18px;height:18px}
+.map-tools label:has(input:checked){border-color:var(--amber)}
+.wrf-intro{margin:28px 0 12px;font-size:17px;line-height:1.55;max-width:80ch;color:#E8DDB8}
+.wrf-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:0 0 4px}
+.wrf-card{background:#2A2720;border:2px solid #5C5649;border-left:10px solid var(--c);padding:12px 14px}
+.wrf-card .t{font-family:'Anton',sans-serif;font-size:26px;line-height:1;text-transform:uppercase}
+.wrf-card .m{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);margin:6px 0 10px}
+.wrf-card label{padding:5px 10px;font-size:15px;border-width:1px}
+.wrf-card .btn{padding:5px 10px;font-size:15px;margin-left:6px}
+.map-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.map-chip{appearance:none;cursor:pointer;background:#2A2720;color:var(--paper);border:2px solid #5C5649;padding:6px 12px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase}
+.map-chip:hover,.map-chip:focus-visible{border-color:var(--amber);color:var(--amber)}
+.map-chip b{display:inline-block;min-width:22px;height:22px;line-height:22px;margin-right:6px;text-align:center;color:#fff;background:var(--red);border-radius:50%;font-family:'Anton',sans-serif;font-weight:400;font-size:13px}
+.map-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:14px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#E8DDB8}
+.map-legend i{display:inline-block;width:14px;height:14px;margin-right:5px;vertical-align:-2px;border:1px solid rgba(255,255,255,.3)}
+.map-file{margin-top:14px;font-size:15px;color:#E8DDB8}
+.map-file input{color:inherit;max-width:100%}
+.leaflet-popup-content{font-family:'Barlow',sans-serif;font-size:15px;line-height:1.4;margin:12px 14px}
+.leaflet-popup-content strong{font-family:'Anton',sans-serif;font-weight:400;font-size:20px;text-transform:uppercase}
 .leaflet-tooltip.berg-map-label{background:var(--ink);border:1px solid var(--amber);border-radius:2px;color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;padding:3px 7px}
 .leaflet-tooltip.berg-map-label:before{display:none}
 #gpx-profile{margin-top:16px}
@@ -524,7 +550,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
 .qbar{height:8px;background:#d7c58e;margin-bottom:18px}.qbar i{display:block;height:100%;background:var(--red);transition:width .4s}
 .pwa-note{font-size:14px;color:#BDB291;margin-top:10px}
 #meteo-paves{font-size:30px}
- 
+
 /* Vidéos des bergs */
 .bd-video{margin:20px 0 0}
 .bd-video h4{margin:0 0 10px;font-family:'Anton',sans-serif;font-weight:400;font-size:26px;text-transform:uppercase}
@@ -733,7 +759,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     <p style="margin:32px 0 0;font-size:16px;color:var(--muted);max-width:70ch">La Kruisberg, l'Oude Kruisberg et le Hotond forment une seule double montée, à Ronse. Le Kluisberg et le Mont de l'Enclus sont les deux versants d'une même colline.</p>
   </div>
 </section>
- 
+
 <dialog id="bergDlg" aria-labelledby="bd-title">
   <div class="bd">
     <button class="bd-x" id="bd-close" aria-label="Fermer la fiche">×</button>
@@ -753,7 +779,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     </div>
   </div>
 </dialog>
- 
+
 <!-- PARCOURS -->
 <section id="parcours" class="dark">
   <div class="wrap">
@@ -781,10 +807,34 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     <div class="frise-ends"><span>Départ · 0 km · 9 h</span><span>Arrivée · 141,7 km</span></div>
     <ol class="etapes" id="etapes"></ol>
     <p class="bd-note" style="color:#BDB291">Heures estimées avec 22 km/h en roulant, 5 minutes de regroupement par berg et une pause d'une heure à 't Juiste Verzet.</p>
- 
-    <h3 class="anton" style="font-size:40px;margin:56px 0 8px;color:var(--amber)">Carte et profil</h3>
-    <div id="map" role="region" aria-label="Carte du parcours"></div>
+
+    <h3 class="anton" style="font-size:40px;margin:56px 0 8px;color:var(--amber)">Carte interactive</h3>
+    <p class="lead" style="margin-bottom:0">Notre tracé, les dix bergs et les parcours de la cyclo officielle We Ride Flanders du même jour. Active ou masque les calques, clique sur un berg pour sa fiche.</p>
+    <div class="map-tools" id="map-tools" role="group" aria-label="Calques de la carte">
+      <label><input type="checkbox" data-layer="ours" checked> Notre tracé</label>
+      <label><input type="checkbox" data-layer="bergs" checked> Les 10 bergs</label>
+      <label><input type="checkbox" data-layer="haltes" checked> Haltes</label>
+      <label><input type="checkbox" data-layer="zone" checked> Zone des bergs</label>
+      <label><input type="checkbox" data-layer="wrf" checked> We Ride Flanders</label>
+    </div>
+    <div id="map" role="region" aria-label="Carte interactive du parcours, des bergs et de We Ride Flanders"></div>
+    <div class="map-legend" aria-label="Légende des repères">
+      <span>Berg : triangle numéroté, taille = longueur</span>
+      <span>Couleur = pente max. :</span>
+      <span><i style="background:#F2C230"></i>&lt; 8 %</span>
+      <span><i style="background:#E2672A"></i>8-13 %</span>
+      <span><i style="background:#C23B22"></i>13-16 %</span>
+      <span><i style="background:#8E2A5E"></i>&gt; 16 %</span>
+      <span>Trait blanc intérieur = pavés</span>
+    </div>
+    <div class="map-chips" id="map-chips" aria-label="Aller à un berg"></div>
     <p id="map-note" class="bd-note" style="color:#BDB291"></p>
+
+    <h3 class="anton" style="font-size:32px;margin:40px 0 8px;color:var(--amber)">We Ride Flanders, le même samedi</h3>
+    <p class="wrf-intro">Le 3 avril 2027, la cyclo officielle <strong>We Ride Flanders</strong> propose quatre parcours, avec arrivée à Audenarde (Oudenaarde) sous l'arche du Ronde. Notre sortie depuis Lille vient à leur rencontre dans les Ardennes flamandes. Distances et dénivelés annoncés par l'organisation, approximatifs tant que les tracés ne sont pas confirmés.</p>
+    <div class="wrf-cards" id="wrf-cards"></div>
+    <p class="bd-note" style="color:#BDB291">Les tracés officiels (GPX) ne sont pas encore publiés. Ils apparaîtront ici dès que les fichiers <code>wrf-80.gpx</code>, <code>wrf-130.gpx</code>, <code>wrf-160.gpx</code> et <code>wrf-240.gpx</code> seront déposés à côté de la page. Infos et inscriptions : <a href="https://werideflanders.com/en/" target="_blank" rel="noopener" style="color:var(--amber)">werideflanders.com</a>.</p>
+    <div class="map-file"><label for="gpx-file">Ajouter un GPX sur la carte (par exemple un parcours We Ride Flanders) :</label><br><input type="file" id="gpx-file" accept=".gpx,application/gpx+xml"></div>
     <figure id="gpx-profile" class="bd-chart" hidden><svg id="gpx-svg" role="img" aria-label="Profil altimétrique du tracé GPX"></svg></figure>
   </div>
 </section>
@@ -821,7 +871,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
       <div class="card reveal"><div class="ic">🤝</div><h3>Covoiturage</h3><p>Trouve ou propose des places avec les autres participants, via le contact WhatsApp.</p><div class="cta-row"><button class="btn btn-ink" type="button" data-carpool="cherche">Je cherche une place</button><button class="btn btn-amber" type="button" data-carpool="propose">Je propose des places</button></div></div>
       <div class="card reveal"><div class="ic">🏁</div><h3>Le retour</h3><p>La sortie finit là où elle a commencé : Marcq-en-Barœul. Aucune navette de retour n'est annoncée, prévois donc un plan B (proche, taxi) si tu dois abandonner, et préviens le groupe.</p></div>
     </div>
- 
+
     <h3 class="sub" id="securite">Sécurité et règles de la sortie</h3>
     <ul class="check">
       <li>Casque obligatoire, vélo révisé (freins, pneus, transmission).</li>
@@ -835,7 +885,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     </ul>
   </div>
 </section>
- 
+
 <!-- CHECKLIST -->
 <section class="dark" id="materiel">
   <div class="wrap">
@@ -868,7 +918,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
       <div class="card reveal"><div class="tip-ic">🛑</div><h3>Freine avant, pas dessus</h3><p>Ralentis avant les pavés en descente, surtout par temps humide. Garde une distance de sécurité dans le groupe.</p></div>
       <div class="card reveal"><div class="tip-ic">🍌</div><h3>Mange avant d'avoir faim</h3><p>Une barre ou un gel toutes les 30 à 45 minutes, et bois régulièrement, même s'il fait frais.</p></div>
     </div>
- 
+
     <h3 class="sub">Ton plan de ravitaillement</h3>
     <p class="lead" style="margin-bottom:12px">Un ordre de grandeur pour les 141 km. À ajuster à ton ventre et à ton expérience.</p>
     <div class="calc">
@@ -895,7 +945,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
       <div class="calc-out" id="calc-out" aria-live="polite"></div>
     </div>
     <p class="terr-note">Pause d'une heure au café comptée dans la durée. Repères généraux pour une sortie longue, pas un avis médical.</p>
- 
+
     <h3 class="sub">Préparer l'échéance</h3>
     <p class="lead" style="margin-bottom:24px">Une trame indicative pour arriver prêt le 3 avril. À adapter à ton niveau.</p>
     <div class="tl">
@@ -906,7 +956,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     </div>
   </div>
 </section>
- 
+
 <!-- FLANDRIEN -->
 <section id="flandrien" style="background:#141310;color:var(--paper);border-top:4px solid var(--red)">
   <div class="wrap">
@@ -962,7 +1012,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
   <img id="photo-img" alt="">
   <p id="photo-cap"></p>
 </dialog>
- 
+
 <!-- VOIX -->
 <section id="voix">
   <div class="wrap">
@@ -1059,12 +1109,12 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     <div class="eyebrow">Les terres traversées</div>
     <h2 class="big">Deux pays, une même colline</h2>
     <p class="lead">Le parcours quitte la métropole lilloise, longe l'Escaut et grimpe dans deux régions voisines : la Wallonie picarde, côté francophone, et les Ardennes flamandes, côté néerlandophone. Même relief, mêmes pavés, mais deux langues, deux histoires et deux cartes de bières.</p>
- 
+
     <div class="terr-tabs" role="tablist" aria-label="Choisir une région">
       <button class="terr-tab" role="tab" id="tab-wp" aria-controls="pan-wp" aria-selected="true">Wallonie picarde</button>
       <button class="terr-tab" role="tab" id="tab-af" aria-controls="pan-af" aria-selected="false" tabindex="-1">Ardennes flamandes</button>
     </div>
- 
+
     <!-- WALLONIE PICARDE -->
     <div class="terr-panel" role="tabpanel" id="pan-wp" aria-labelledby="tab-wp">
       <div class="terr-intro">
@@ -1077,7 +1127,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <div class="terr-fact"><b>Picard</b><span>Langue régionale</span></div>
         <div class="terr-fact"><b>UNESCO</b><span>Cathédrale &amp; beffroi</span></div>
       </div>
- 
+
       <h3 class="terr-h">Histoire</h3>
       <div class="tl">
         <div class="row reveal"><div class="y" style="font-size:30px">Antiquité</div><div class="t"><strong>Turnacum, cité romaine.</strong> Tournai est l'une des plus anciennes villes de Belgique, établie sur l'Escaut le long d'un axe romain majeur.</div></div>
@@ -1086,24 +1136,24 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <div class="row reveal"><div class="y" style="font-size:30px">1745</div><div class="t"><strong>Bataille de Fontenoy.</strong> Dans la campagne tournaisienne, victoire française pendant la guerre de Succession d'Autriche.</div></div>
         <div class="row reveal"><div class="y" style="font-size:30px">XIXe siècle</div><div class="t"><strong>Pierre, textile, agriculture.</strong> La pierre bleue de Tournai, la carrière et l'industrie rurale façonnent villages et paysages.</div></div>
       </div>
- 
+
       <h3 class="terr-h">Topographie</h3>
       <div class="cards">
         <div class="card reveal"><div class="ic">🏞️</div><h3>Une vallée, des collines</h3><p>L'Escaut traverse Tournai, puis le terrain se relève en une succession de collines peu élevées mais abruptes par endroits, héritées de dépôts sableux et argileux.</p></div>
         <div class="card reveal"><div class="ic">⛰️</div><h3>Mont Saint-Aubert</h3><p>Une butte isolée au-dessus de Tournai, couronnée par un sanctuaire. Les vues sur la plaine y sont dégagées, la montée est régulière et soutenue.</p></div>
         <div class="card reveal"><div class="ic">🌳</div><h3>Pays des Collines</h3><p>Bocages, bois et petites routes sinueuses entre Frasnes-lez-Anvaing, Flobecq et Ellezelles. La Croisette en est un bel exemple.</p></div>
       </div>
- 
+
       <h3 class="terr-h">Lien avec le cyclisme</h3>
       <p class="bd-desc" style="max-width:72ch">La Wallonie picarde est le prolongement naturel des classiques flandriennes. Les mêmes collines, de part et d'autre de la frontière linguistique, servent de terrain de jeu aux coureurs et aux cyclos : on y croise des parcours d'entraînement, des courses locales et les passages réguliers de grandes épreuves du début de saison, qui empruntent le Mont de l'Enclus, la Croisette ou leurs voisines. Plus au sud de la métropole lilloise, le Paris-Roubaix partage avec elle l'esprit des pavés et des classiques du Nord.</p>
- 
+
       <h3 class="terr-h">Gastronomie</h3>
       <div class="cards">
         <div class="card reveal"><div class="ic">🍟</div><h3>La friterie, institution</h3><p>Les frites à la graisse de bœuf, la sauce et le fricadelle sont un rituel avant et après la sortie.</p></div>
         <div class="card reveal"><div class="ic">🥘</div><h3>Cuisine du terroir</h3><p>Carbonade à la bière, plats mijotés, volailles et produits de la ferme : une cuisine de fermes et d'estaminets, généreuse et sans chichis.</p></div>
         <div class="card reveal"><div class="ic">🎭</div><h3>Géants et ducasses</h3><p>À Ath, la Ducasse et ses géants processionnels sont inscrits au patrimoine immatériel de l'UNESCO. Les fêtes de village rythment l'année.</p></div>
       </div>
- 
+
       <h3 class="terr-h">Les bières</h3>
       <div class="beers">
         <div class="beer reveal"><h4>Saison Dupont</h4><div class="pl">Brasserie Dupont · Tourpes (Leuze)</div><p>La saison de référence : sèche, houblonnée, très désaltérante. Brassée à la ferme depuis le XIXe siècle.</p></div>
@@ -1113,7 +1163,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <div class="beer reveal"><h4>Tournay</h4><div class="pl">Brasserie Cazeau · Templeuve</div><p>Une brasserie de village tournaisienne, tradition familiale et recettes régionales.</p></div>
       </div>
     </div>
- 
+
     <!-- ARDENNES FLAMANDES -->
     <div class="terr-panel" role="tabpanel" id="pan-af" aria-labelledby="tab-af" hidden>
       <div class="terr-intro">
@@ -1126,7 +1176,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <div class="terr-fact"><b>Néerlandais</b><span>Langue locale</span></div>
         <div class="terr-fact"><b>Bergs</b><span>Pavés et pentes courtes</span></div>
       </div>
- 
+
       <h3 class="terr-h">Histoire</h3>
       <div class="tl">
         <div class="row reveal"><div class="y" style="font-size:30px">Moyen Âge</div><div class="t"><strong>Audenarde, ville drapière.</strong> Comme toute la Flandre, la région prospère grâce au textile. Audenarde est célèbre pour ses tapisseries.</div></div>
@@ -1135,28 +1185,28 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <div class="row reveal"><div class="y" style="font-size:30px">XIXe siècle</div><div class="t"><strong>Renaix, ville textile.</strong> L'industrie du textile s'y développe, avec ses ouvriers, ses usines et ses coopératives.</div></div>
         <div class="row reveal"><div class="y" style="font-size:30px">1913</div><div class="t"><strong>Naissance du Ronde.</strong> La première édition lance l'histoire sportive de la région, avec le lion de Flandre pour emblème.</div></div>
       </div>
- 
+
       <h3 class="terr-h">Topographie</h3>
       <div class="cards">
         <div class="card reveal"><div class="ic">🏔️</div><h3>Des buttes, pas des montagnes</h3><p>Les sommets dépassent à peine 150 mètres, mais les pentes sont raides et rapprochées, ce qui crée ces murs bien connus.</p></div>
         <div class="card reveal"><div class="ic">🌾</div><h3>Prairies et chemins creux</h3><p>Petites routes agricoles, chemins pavés et talus boisés. Les pavés viennent d'anciens chemins de ferme, d'où leur irrégularité.</p></div>
         <div class="card reveal"><div class="ic">🌊</div><h3>L'Escaut</h3><p>Le fleuve passe à Audenarde et sert de repère à la course, qui s'y termine. À l'est de la région, la Dendre dessine une autre vallée.</p></div>
       </div>
- 
+
       <h3 class="terr-h">Lien avec le cyclisme</h3>
       <div class="cards">
         <div class="card reveal"><div class="ic">🏁</div><h3>Ville d'arrivée</h3><p>Depuis 2012, le Tour des Flandres arrive à Audenarde. C'est aussi le siège du musée consacré au Ronde, le Centrum Ronde van Vlaanderen.</p></div>
         <div class="card reveal"><div class="ic">🚴</div><h3>Un calendrier de classiques</h3><p>Omloop Het Nieuwsblad, E3, Dwars door Vlaanderen : chaque printemps, les mêmes collines servent de décor à plusieurs courses.</p></div>
         <div class="card reveal"><div class="ic">☕</div><h3>Wielercafés</h3><p>Les cafés de cyclistes, comme 't Juiste Verzet sur l'Oude Kwaremont, font partie du paysage et du rituel des fans.</p></div>
       </div>
- 
+
       <h3 class="terr-h">Gastronomie</h3>
       <div class="cards">
         <div class="card reveal"><div class="ic">🥧</div><h3>Mattentaart</h3><p>Spécialité de Grammont (Geraardsbergen), cette tarte au lait caillé est la douceur incontournable des lieux : la ville est aussi celle du célèbre Muur.</p></div>
         <div class="card reveal"><div class="ic">🍲</div><h3>Waterzooi &amp; carbonade</h3><p>Plats mijotés flamands, au poulet ou au bœuf et à la bière, souvent servis avec des frites.</p></div>
         <div class="card reveal"><div class="ic">🍟</div><h3>Frites et sauces</h3><p>Frites bien dorées, mayonnaise et sauces maison : le repas d'après-course par excellence.</p></div>
       </div>
- 
+
       <h3 class="terr-h">Les bières</h3>
       <div class="beers">
         <div class="beer reveal"><h4>Liefmans</h4><div class="pl">Audenarde</div><p>Brasserie historique, spécialiste des bruns acides et des bières aux fruits comme la Kriek.</p></div>
@@ -1164,11 +1214,11 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
         <div class="beer reveal"><h4>Bière d'abbaye</h4><div class="pl">À l'arrivée</div><p>Notre rituel : une belle bière d'abbaye avec les frites pour célébrer les 141 km.</p></div>
       </div>
     </div>
- 
+
     <p class="terr-note">Repères historiques et gastronomiques indicatifs, à vérifier avant publication. Les noms et lieux de brasseries peuvent évoluer.</p>
   </div>
 </section>
- 
+
 <!-- QUIZ -->
 <section id="quiz" style="background:var(--cream)">
   <div class="wrap">
@@ -1178,7 +1228,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
     <div class="quiz" id="quiz-box" aria-live="polite"></div>
   </div>
 </section>
- 
+
 <!-- FAQ -->
 <section id="faq" style="background:var(--paper)">
   <div class="wrap" style="max-width:860px">
@@ -1245,7 +1295,7 @@ dialog#photoDlg::backdrop{background:rgba(28,26,22,.85)}
 </section>
  
 </main>
- 
+
 <footer>
   <div class="wrap">
     <h2 class="anton" style="font-size:32px;margin:0 0 16px">Sources &amp; références</h2>
@@ -1316,7 +1366,7 @@ function upd() {
 }
 new IntersectionObserver(es => { regVisible = es[0].isIntersecting; upd(); }).observe(document.getElementById('participer'));
 addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
- 
+
 /* Reveal on scroll */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
@@ -1414,11 +1464,11 @@ function addToCalendar() {
   a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
   a.download = 'tour-des-flandres-cyclo.ics'; a.click();
 }
- 
+
 /* Animations en pause quand elles ne sont pas visibles */
 const vio = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)), { rootMargin: '100px' });
 document.querySelectorAll('.road,.ticker,.studio').forEach(el => vio.observe(el));
- 
+
 /* ===== V2 ===== */
 function toast(t) {
   const el = document.getElementById('toast');
@@ -1450,7 +1500,7 @@ document.getElementById('totop').addEventListener('click', () => scrollTo({ top:
 /* Agenda : confirmation */
 const _cal = addToCalendar;
 addToCalendar = function () { _cal(); toast('Événement ajouté à ton agenda'); };
- 
+
 /* ===== Fiches des bergs ===== */
 const BERGS = [
  {id:'kluisberg', nm:'Kluisberg', sb:"Mont de l'Enclus", len:925, avg:6.8, max:14.5, surf:'Asphalte', pk:.6,
@@ -1567,7 +1617,7 @@ dlg.addEventListener('close', () => { document.documentElement.style.overflow = 
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 document.getElementById('bd-prev').addEventListener('click', () => openBerg(BERGS[(cur + BERGS.length - 1) % BERGS.length].id));
 document.getElementById('bd-next').addEventListener('click', () => openBerg(BERGS[(cur + 1) % BERGS.length].id));
- 
+
 /* ===== Compteur d'inscrits ===== */
 let nbInscrits = CFG.inscrits || 0;
 function showCount(n) {
@@ -1593,7 +1643,7 @@ function registerOnce() {
   try { localStorage.setItem('flandres-inscrit', '1'); } catch (e) {}
 }
 document.getElementById('reg-form').addEventListener('submit', registerOnce);
- 
+
 /* ===== Onglets Terroirs (clavier inclus) ===== */
 (function () {
   const tabs = [...document.querySelectorAll('.terr-tab')];
@@ -1619,7 +1669,7 @@ document.getElementById('reg-form').addEventListener('submit', registerOnce);
     });
   });
 })();
- 
+
 /* ===== Frise des bergs + heures de passage ===== */
 const TOTAL_KM = 141.74, RAVITO_ID = 'kwaremont';
 const ETAPES = BERGS.map(b => ({ b, km: CFG.bergKm[b.id] })).filter(e => typeof e.km === 'number').sort((a, c) => a.km - c.km);
@@ -1635,7 +1685,7 @@ function heure(km, rang) {
   fr_.innerHTML = ETAPES.map((e, i) => '<button class="pt" type="button" data-open="' + e.b.id + '" style="left:' + (e.km / TOTAL_KM * 100).toFixed(2) + '%" aria-label="Berg ' + (i + 1) + ' : ' + e.b.nm + ', kilomètre ' + fr(e.km) + '">' + (i + 1) + '</button>').join('');
   ol.innerHTML = ETAPES.map((e, i) => '<li><button class="etape" type="button" data-open="' + e.b.id + '"><span class="n">' + (i + 1) + '</span><span class="nm">' + e.b.nm + '</span><span class="km">km ' + fr(e.km) + '</span><span class="hr">≈ ' + heure(e.km, i) + '</span></button></li>').join('');
 })();
- 
+
 /* ===== Carte (Leaflet) + tracé GPX + profil ===== */
 function loadLeaflet() {
   return new Promise((res, rej) => {
@@ -1644,13 +1694,15 @@ function loadLeaflet() {
     const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s);
   });
 }
-async function loadGpx() {
+function parseGpx(text) {
+  const x = new DOMParser().parseFromString(text, 'application/xml');
+  const pts = [...x.querySelectorAll('trkpt')].map(p => { const e = p.querySelector('ele'); return { la: +p.getAttribute('lat'), lo: +p.getAttribute('lon'), el: e ? +e.textContent : 0 }; });
+  return pts.length > 1 ? pts : null;
+}
+async function loadGpx(url) {
   try {
-    const r = await fetch('./parcours.gpx'); if (!r.ok) throw 0;
-    const x = new DOMParser().parseFromString(await r.text(), 'application/xml');
-    const pts = [...x.querySelectorAll('trkpt')].map(p => { const e = p.querySelector('ele'); return { la: +p.getAttribute('lat'), lo: +p.getAttribute('lon'), el: e ? +e.textContent : 0 }; });
-    if (pts.length < 2) throw 0;
-    return pts;
+    const r = await fetch(url || './parcours.gpx'); if (!r.ok) throw 0;
+    return parseGpx(await r.text());
   } catch (e) { return null; }
 }
 function drawProfile(pts) {
@@ -1677,49 +1729,156 @@ function drawProfile(pts) {
   document.getElementById('gpx-profile').hidden = false;
 }
 let mapDone = false;
+/* Positions APPROXIMATIVES des bergs, utilisées tant qu'aucun GPX n'est déposé (à vérifier). Avec parcours.gpx, elles sont recalculées d'après les kilomètres. */
+const BERG_GEO = {
+  kluisberg: [50.756, 3.489], knokteberg: [50.766, 3.507], kwaremont: [50.779, 3.543], paterberg: [50.7823, 3.5467],
+  koppenberg: [50.804, 3.585], taaienberg: [50.793, 3.625], muziekberg: [50.772, 3.585], kruisberg: [50.745, 3.612],
+  croisette: [50.690, 3.610], saintaubert: [50.628, 3.410]
+};
+const HALTES = [
+  { nm: "'t Juiste Verzet", sb: "Kluisbergen · sur l'Oude Kwaremont", ll: [50.7805, 3.5415] },
+  { nm: 'Le Petit Sarlat', sb: 'Frasnes-lez-Anvaing · près de la Croisette', ll: [50.6833, 3.5972] }
+];
+const OUDENAARDE = [50.8446, 3.6044], BRUGES = [51.2093, 3.2247];
+const WRF = [
+  { id: '80', km: 80, d: 1025, rav: 2, from: 'Audenarde', c: '#2F9E44' },
+  { id: '130', km: 130, d: 1500, rav: 3, from: 'Audenarde', c: '#1C7ED6' },
+  { id: '160', km: 160, d: 1800, rav: 4, from: 'Audenarde', c: '#B14FD0' },
+  { id: '240', km: 240, d: 2100, rav: 5, from: 'Bruges', c: '#F08C00' }
+];
+const MAPAPI = {};
+function bergIcon(b, n) {
+  const sz = Math.round(30 + Math.min(16, b.len / 2200 * 16)), fill = colour(b.max), pave = b.surf && b.surf.indexOf('Pavés') === 0;
+  const svg = '<svg viewBox="0 0 40 40" width="' + sz + '" height="' + sz + '" aria-hidden="true"><path d="M20 3 38 35H2Z" fill="' + fill + '" stroke="#1C1A16" stroke-width="3" stroke-linejoin="round"/>' +
+    (pave ? '<path d="M20 8 33 32H7Z" fill="none" stroke="#FFF6DD" stroke-width="1.6" stroke-linejoin="round"/>' : '') +
+    '<text x="20" y="31" text-anchor="middle" font-size="15" font-family="Anton,Impact,sans-serif" fill="#FFF6DD" stroke="#1C1A16" stroke-width=".7" paint-order="stroke">' + n + '</text></svg>';
+  return L.divIcon({ className: 'berg-map-marker', html: svg, iconSize: [sz, sz], iconAnchor: [sz / 2, sz - 3] });
+}
+function ptIcon(label, col) { return L.divIcon({ className: 'pt-marker', html: '<span style="background:' + col + '">' + label + '</span>', iconSize: null, iconAnchor: [30, 14] }); }
+function cumDist(pts) {
+  const R = 6371000, rad = Math.PI / 180, cum = [0];
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i], dl = (b.la - a.la) * rad, dn = (b.lo - a.lo) * rad;
+    const h = Math.sin(dl / 2) ** 2 + Math.cos(a.la * rad) * Math.cos(b.la * rad) * Math.sin(dn / 2) ** 2;
+    cum.push(cum[i - 1] + 2 * R * Math.asin(Math.sqrt(h)));
+  }
+  return cum;
+}
 async function initMap() {
   const note = document.getElementById('map-note');
   try { await loadLeaflet(); } catch (e) { note.textContent = 'Carte indisponible sans connexion. Le tracé complet est sur Strava.'; return; }
-  const map = L.map('map', { scrollWheelZoom: false }).setView([50.73, 3.35], 9);
+  const map = L.map('map', { scrollWheelZoom: false, zoomSnap: .5 }).setView([50.76, 3.4], 9);
+  MAPAPI.map = map;
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
-  L.marker(CFG.depart).addTo(map).bindPopup('Départ et arrivée : Marcq-en-Barœul');
+  const G = { ours: L.layerGroup().addTo(map), bergs: L.layerGroup().addTo(map), haltes: L.layerGroup().addTo(map), zone: L.layerGroup().addTo(map), wrf: L.layerGroup().addTo(map) };
+  const wrfG = {};
+
+  /* Départ / arrivée */
+  L.marker(CFG.depart, { icon: ptIcon('DÉPART · ARRIVÉE', '#1C1A16') }).addTo(G.ours).bindPopup('<strong>Départ et arrivée</strong><br>Marcq-en-Barœul, 9 h');
+
+  /* Zone des bergs (indicative) */
+  L.polygon([[50.735, 3.44], [50.735, 3.66], [50.835, 3.66], [50.835, 3.44]], { color: '#E2951A', weight: 2, dashArray: '6 6', fillColor: '#E2951A', fillOpacity: .08 }).addTo(G.zone)
+    .bindTooltip('Zone des bergs (indicatif)', { sticky: true, className: 'berg-map-label' });
+
+  /* Notre tracé : GPX si présent, sinon schéma */
   const pts = await loadGpx();
+  let pointAtKm = null;
   if (pts) {
-    const line = L.polyline(pts.map(p => [p.la, p.lo]), { color: '#C23B22', weight: 4 }).addTo(map);
-    map.fitBounds(line.getBounds(), { padding: [28, 28] });
- 
-    /* Distance cumulée du GPX, puis interpolation de la position de chaque berg au kilomètre configuré. */
-    const R = 6371000, rad = Math.PI / 180, cum = [0];
-    for (let i = 1; i < pts.length; i++) {
-      const a = pts[i - 1], b = pts[i], dl = (b.la - a.la) * rad, dn = (b.lo - a.lo) * rad;
-      const h = Math.sin(dl / 2) ** 2 + Math.cos(a.la * rad) * Math.cos(b.la * rad) * Math.sin(dn / 2) ** 2;
-      cum.push(cum[i - 1] + 2 * R * Math.asin(Math.sqrt(h)));
-    }
-    function pointAtKm(km) {
-      const target = km * 1000;
-      let i = cum.findIndex(d => d >= target);
+    const cum = cumDist(pts);
+    L.polyline(pts.map(p => [p.la, p.lo]), { color: '#C23B22', weight: 5, opacity: .95 }).addTo(G.ours).bindTooltip('Notre tracé depuis Lille', { sticky: true, className: 'berg-map-label' });
+    pointAtKm = km => {
+      const t = km * 1000; const i = cum.findIndex(d => d >= t);
       if (i < 0) return [pts[pts.length - 1].la, pts[pts.length - 1].lo];
       if (i === 0) return [pts[0].la, pts[0].lo];
-      const ratio = (target - cum[i - 1]) / (cum[i] - cum[i - 1] || 1);
-      return [pts[i - 1].la + (pts[i].la - pts[i - 1].la) * ratio,
-              pts[i - 1].lo + (pts[i].lo - pts[i - 1].lo) * ratio];
-    }
-    ETAPES.forEach((e, i) => {
-      const icon = L.divIcon({ className: 'berg-map-marker', html: '<span>' + (i + 1) + '</span>', iconSize: [30, 30], iconAnchor: [15, 15] });
-      L.marker(pointAtKm(e.km), { icon }).addTo(map)
-        .bindTooltip((i + 1) + '. ' + e.b.nm + ' · km ' + fr(e.km), { className: 'berg-map-label', direction: 'top', offset: [0, -12] })
-        .bindPopup('<strong>' + (i + 1) + '. ' + e.b.nm + '</strong><br>Km ' + fr(e.km) + '<br><button type="button" class="btn btn-ink" style="margin-top:8px;padding:6px 10px;font-size:15px" onclick="openBerg(\'' + e.b.id + '\')">Voir la fiche</button>')
-        .on('click', () => { /* le popup permet aussi d'ouvrir la fiche */ });
-    });
+      const r = (t - cum[i - 1]) / (cum[i] - cum[i - 1] || 1);
+      return [pts[i - 1].la + (pts[i].la - pts[i - 1].la) * r, pts[i - 1].lo + (pts[i].lo - pts[i - 1].lo) * r];
+    };
     drawProfile(pts);
     const a = document.getElementById('gpx-dl'); a.href = './parcours.gpx'; a.setAttribute('download', 'tour-des-flandres-cyclo.gpx'); a.removeAttribute('target');
-    note.textContent = 'Tracé GPX complet et dix repères positionnés le long du parcours. Les positions dépendent des kilomètres indicatifs configurés plus haut. Active la molette avec Ctrl ou deux doigts pour zoomer.';
-  } else {
-    note.textContent = 'Le tracé détaillé est disponible sur Strava, au format GPX.';
   }
+  const pos = e => pointAtKm ? pointAtKm(e.km) : BERG_GEO[e.b.id];
+  if (!pts) {
+    const seq = [CFG.depart].concat(ETAPES.map(pos), [CFG.depart]);
+    L.polyline(seq, { color: '#C23B22', weight: 3, dashArray: '8 8', opacity: .85 }).addTo(G.ours).bindTooltip('Schéma : ordre des bergs, pas le tracé réel', { sticky: true, className: 'berg-map-label' });
+  }
+
+  /* Bergs : repères graphiques */
+  const markers = {};
+  ETAPES.forEach((e, i) => {
+    const b = e.b, ll = pos(e);
+    const m = L.marker(ll, { icon: bergIcon(b, i + 1), riseOnHover: true, title: b.nm }).addTo(G.bergs)
+      .bindTooltip((i + 1) + '. ' + b.nm + ' · ' + fmtLen(b.len) + ' · ' + fr(b.avg) + ' % moy. · max ' + fr(b.max) + ' %', { className: 'berg-map-label', direction: 'top', offset: [0, -18] })
+      .bindPopup('<strong>' + (i + 1) + '. ' + b.nm + '</strong><br><em>' + (b.sb || '') + '</em><br>' + fmtLen(b.len) + ' · ' + fr(b.avg) + ' % moy. · ' + fr(b.max) + ' % max' + (b.surf ? ' · ' + b.surf : '') + '<br>Km ' + fr(e.km) + ' · vers ' + heure(e.km, i) +
+        '<br><button type="button" class="btn btn-ink" style="margin-top:8px;padding:6px 10px;font-size:15px" onclick="openBerg(\'' + b.id + '\')">Voir la fiche</button>');
+    markers[b.id] = { m, ll };
+  });
+  document.getElementById('map-chips').innerHTML = ETAPES.map((e, i) => '<button class="map-chip" type="button" data-fly="' + e.b.id + '"><b>' + (i + 1) + '</b>' + e.b.nm + '</button>').join('');
+  document.getElementById('map-chips').addEventListener('click', ev => {
+    const t = ev.target.closest('[data-fly]'); if (!t) return;
+    const k = markers[t.dataset.fly]; if (!k) return;
+    if (!map.hasLayer(G.bergs)) { G.bergs.addTo(map); const c = document.querySelector('[data-layer="bergs"]'); if (c) c.checked = true; }
+    map.flyTo(k.ll, 14, { duration: .8 }); setTimeout(() => k.m.openPopup(), 850);
+    document.getElementById('map').scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+
+  /* Haltes */
+  HALTES.forEach(h => L.marker(h.ll, { icon: ptIcon('☕ ' + h.nm.toUpperCase(), '#2F6B8A') }).addTo(G.haltes).bindPopup('<strong>' + h.nm + '</strong><br>' + h.sb + '<br><small>Position approximative</small>'));
+
+  /* We Ride Flanders */
+  L.marker(OUDENAARDE, { icon: ptIcon('🏁 WRF · ARRIVÉE AUDENARDE', '#1C1A16') }).addTo(G.wrf).bindPopup('<strong>We Ride Flanders</strong><br>Arrivée de tous les parcours à Audenarde (Minderbroedersstraat), sous l\'arche du Ronde.<br>Départ des 80, 130 et 160 km à Audenarde.');
+  const cards = document.getElementById('wrf-cards');
+  cards.innerHTML = WRF.map(w => '<div class="wrf-card" style="--c:' + w.c + '"><div class="t">' + w.km + ' km</div><div class="m">≈ ' + w.d.toLocaleString('fr-FR') + ' m D+ · ' + w.rav + ' ravitos<br>Départ ' + w.from + ' · arrivée Audenarde</div><label><input type="checkbox" data-wrf="' + w.id + '" checked> Afficher</label><button class="btn btn-ink" type="button" data-wrf-fly="' + w.id + '">Voir</button><div class="m" style="margin:8px 0 0;color:#BDB291;text-transform:none;letter-spacing:0" id="wrf-st-' + w.id + '">Tracé officiel : en attente</div></div>').join('');
+  for (const w of WRF) {
+    const g = wrfG[w.id] = L.layerGroup().addTo(G.wrf);
+    const st = w.from === 'Bruges' ? BRUGES : OUDENAARDE;
+    if (w.from === 'Bruges') L.marker(BRUGES, { icon: ptIcon('WRF 240 · DÉPART BRUGES', w.c) }).addTo(g).bindPopup('<strong>We Ride Flanders 240 km</strong><br>Départ de Bruges, arrivée à Audenarde.');
+    w.start = st;
+    const q = await loadGpx('./wrf-' + w.id + '.gpx');
+    if (q) {
+      const pl = L.polyline(q.map(p => [p.la, p.lo]), { color: w.c, weight: 4, opacity: .9 }).addTo(g).bindTooltip('We Ride Flanders ' + w.km + ' km', { sticky: true, className: 'berg-map-label' });
+      w.bounds = pl.getBounds();
+      document.getElementById('wrf-st-' + w.id).textContent = 'Tracé GPX affiché sur la carte';
+    }
+  }
+  cards.addEventListener('change', ev => {
+    const id = ev.target.dataset.wrf; if (!id) return;
+    ev.target.checked ? wrfG[id].addTo(G.wrf) : G.wrf.removeLayer(wrfG[id]);
+  });
+  cards.addEventListener('click', ev => {
+    const t = ev.target.closest('[data-wrf-fly]'); if (!t) return;
+    const w = WRF.find(x => x.id === t.dataset.wrfFly);
+    if (!map.hasLayer(G.wrf)) { G.wrf.addTo(map); document.querySelector('[data-layer="wrf"]').checked = true; }
+    w.bounds ? map.flyToBounds(w.bounds, { padding: [30, 30] }) : map.flyTo(w.start, w.from === 'Bruges' ? 9 : 11, { duration: .8 });
+    document.getElementById('map').scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+
+  /* Calques */
+  document.getElementById('map-tools').addEventListener('change', ev => {
+    const k = ev.target.dataset.layer; if (!k) return;
+    ev.target.checked ? G[k].addTo(map) : map.removeLayer(G[k]);
+  });
+
+  /* GPX ajouté par la personne */
+  const ownG = L.layerGroup().addTo(map);
+  document.getElementById('gpx-file').addEventListener('change', async ev => {
+    const f = ev.target.files[0]; if (!f) return;
+    const q = parseGpx(await f.text());
+    if (!q) { toast('Fichier GPX illisible'); return; }
+    const pl = L.polyline(q.map(p => [p.la, p.lo]), { color: '#00B3A4', weight: 4, opacity: .95 }).addTo(ownG).bindTooltip(f.name, { sticky: true, className: 'berg-map-label' });
+    map.fitBounds(pl.getBounds(), { padding: [30, 30] });
+    toast('Tracé ajouté : ' + f.name);
+  });
+
+  /* Cadrage initial */
+  const all = [CFG.depart, OUDENAARDE].concat(Object.values(BERG_GEO));
+  map.fitBounds(pts ? L.latLngBounds(pts.map(p => [p.la, p.lo])) : L.latLngBounds(all), { padding: [30, 30] });
+
+  note.textContent = pts
+    ? 'Tracé GPX complet ; les bergs sont placés d\'après leurs kilomètres indicatifs. Active la molette avec Ctrl ou deux doigts pour zoomer.'
+    : 'Le GPX de notre tracé n\'est pas encore chargé : le trait en pointillés est un schéma (ordre des bergs) et les positions des bergs et des haltes sont approximatives. Le tracé détaillé est sur Strava. Active la molette avec Ctrl ou deux doigts pour zoomer.';
 }
 new IntersectionObserver((es, o) => { if (es[0].isIntersecting && !mapDone) { mapDone = true; o.disconnect(); initMap(); } }, { rootMargin: '300px' }).observe(document.getElementById('map'));
- 
+
 /* ===== Météo : vent, direction, état des pavés ===== */
 const WDIR = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'];
 const wdir = d => WDIR[Math.round((((d % 360) + 360) % 360) / 45) % 8];
@@ -1746,7 +1905,7 @@ const wdir = d => WDIR[Math.round((((d % 360) + 360) % 360) / 45) % 8];
     document.getElementById('meteo-jour').textContent = 'La prévision du 3 avril apparaîtra ici environ deux semaines avant le départ.';
   }
 })();
- 
+
 /* ===== Groupe WhatsApp, covoiturage, lieu de rendez-vous ===== */
 if (CFG.groupe) {
   const g = document.getElementById('wa-group'); g.href = CFG.groupe; g.hidden = false;
@@ -1758,7 +1917,7 @@ document.querySelectorAll('[data-carpool]').forEach(b => b.addEventListener('cli
     : 'Salut, je propose des places en covoiturage pour le Tour des Flandres cyclo du 3 avril 2027. Je pars de : ';
   window.open(waUrl(m), '_blank', 'noopener');
 }));
- 
+
 /* ===== Photos ===== */
 (function () {
   if (!CFG.photos || !CFG.photos.length) return;
@@ -1776,7 +1935,7 @@ document.querySelectorAll('[data-carpool]').forEach(b => b.addEventListener('cli
   document.getElementById('photo-x').addEventListener('click', () => dlg2.close());
   dlg2.addEventListener('click', e => { if (e.target === dlg2) dlg2.close(); });
 })();
- 
+
 /* ===== Calculateur de ravitaillement ===== */
 (function () {
   const out = document.getElementById('calc-out'); if (!out) return;
@@ -1792,7 +1951,7 @@ document.querySelectorAll('[data-carpool]').forEach(b => b.addEventListener('cli
   }
   ids.forEach(i => document.getElementById(i).addEventListener('change', run)); run();
 })();
- 
+
 /* ===== Quiz du Flandrien ===== */
 (function () {
   const box = document.getElementById('quiz-box'); if (!box) return;
@@ -1831,12 +1990,12 @@ document.querySelectorAll('[data-carpool]').forEach(b => b.addEventListener('cli
   }
   show();
 })();
- 
+
 /* ===== Hors-ligne (PWA) ===== */
 if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
   addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 }
- 
+
 /* ===== Vidéos des bergs (chargées au clic, sans cookies) ===== */
 const YTQ = { kluisberg: "Kluisberg Mont de l'Enclus course cycliste", knokteberg: 'Knokteberg Côte de Trieu course cycliste', croisette: 'La Croisette Frasnes-lez-Anvaing course cycliste', saintaubert: 'Mont Saint-Aubert Tournai course cycliste' };
 function renderVideo(b) {
@@ -1860,6 +2019,5 @@ dlg.addEventListener('close', () => { document.getElementById('bd-video').innerH
 </script>
 </body>
 </html>
- 
  
  
